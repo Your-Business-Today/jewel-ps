@@ -2,7 +2,6 @@
 	import { listTextFor } from '$lib/site-text.js';
 	import { maintenanceServices, clients, contact, testimonials } from '$lib/site.js';
 	import { reveal } from '$lib/motion.js';
-	import { equalHeights } from '$lib/equalHeights.js';
 	import Seo from '$lib/components/Seo.svelte';
 	import PageHero from '$lib/components/PageHero.svelte';
 	import Testimonials from '$lib/components/Testimonials.svelte';
@@ -54,15 +53,15 @@
 			<p class="kicker">What we cover</p>
 			<h2 class="h-section mt-5 text-white">Every trade. One call.</h2>
 		</div>
-		<ol class="mt-14 grid gap-x-12 sm:grid-cols-2" use:reveal={{ stagger: true }} use:equalHeights={'li[data-emergency]'}>
+		<ol class="mt-14 grid gap-x-12 sm:grid-cols-2" use:reveal={{ stagger: true }}>
 			{#each maintenanceServices as s, i}
-				<li id={s.title === 'Managing Agent Support' ? 'managing-agents' : undefined} data-emergency={s.title.includes('Emergency') ? '' : undefined} class="border-t border-white/10 py-6 {s.title.includes('Emergency') ? 'sm:col-span-2 rounded-[1.25rem] border border-gold/30 bg-gold/[0.06] px-6 sm:px-8' : ''}">
+				<li id={s.title === 'Managing Agent Support' ? 'managing-agents' : undefined} class="border-t border-white/10 py-6 {s.isEmergencyCallout ? 'sm:col-span-2 rounded-[1.25rem] border border-gold/30 bg-gold/[0.06] px-6 sm:px-8' : ''}">
 					<div class="grid grid-cols-[2.5rem_1fr] gap-4">
 						<span class="pt-1 font-display text-xs font-semibold text-gold/80">{String(i + 1).padStart(2, '0')}</span>
 						<div>
 							<h3 class="font-display text-xl font-semibold text-white sm:text-2xl">{s.title}</h3>
 							<p class="mt-2 max-w-xl text-sm leading-relaxed text-grey">{listTextFor('maintenance', s.title)}</p>
-							{#if s.title.includes('Emergency')}<a href={contact.phoneHref} class="btn-gold mt-5">Call {contact.phone}</a>{/if}
+							{#if s.isEmergencyCallout}<a href={contact.phoneHref} class="btn-gold mt-5">Call {contact.phone}</a>{/if}
 						</div>
 					</div>
 				</li>
