@@ -253,7 +253,6 @@ export const refurbServices = [
 export const maintenanceServices = [
 	{ icon: 'wind', title: 'HVAC', text: 'Design, installation and maintenance of heating, ventilation and air-conditioning systems that keep your property comfortable and energy efficient.' },
 	{ icon: 'zap', title: 'Electrical', text: 'Fully qualified, NICEIC-registered electricians for installations, testing and maintenance — from safety inspections to complete system upgrades.' },
-	{ icon: 'bulb', title: 'Emergency Lighting', text: 'Installation, testing and maintenance of emergency lighting so your property is always prepared and compliant.' },
 	{ icon: 'droplets', title: 'Sprinklers', text: 'Complete installation, testing and maintenance of sprinkler systems, keeping your property compliant and protected from fire.' },
 	{ icon: 'droplet', title: 'Plumbing', text: 'Comprehensive plumbing solutions, from routine maintenance to emergency repairs, keeping everything flowing as it should.' },
 	{ icon: 'thermometer', title: 'Boiler & Heating', text: 'Installation, maintenance and repair of boilers and heating systems, engineered for comfort and efficiency.' },
@@ -267,7 +266,8 @@ export const maintenanceServices = [
 	{ icon: 'search', title: 'Leak Investigation', text: 'The latest technology and techniques to find and fix leaks before they cause costly water damage.' },
 	{ icon: 'users', title: 'Managing Agent Support', text: 'Dedicated maintenance support for managing agents and block managers across London and the South East.' },
 	{ icon: 'hammer', title: 'General Maintenance', text: 'Regular inspections, preventative maintenance and responsive repairs that keep your property running smoothly.' },
-	{ icon: 'clock', title: '24hr Emergency Callout', text: 'Experts on standby around the clock, 365 days a year, for fast, reliable help when you need it most.' }
+	{ icon: 'bulb', title: 'Emergency Lighting', text: 'Installation, testing and maintenance of emergency lighting so your property is always prepared and compliant.' },
+	{ icon: 'clock', title: '24hr Emergency Callout', text: 'Experts on standby around the clock, 365 days a year, for fast, reliable help when you need it most.', isEmergencyCallout: true }
 ];
 
 export const restorationServices = [
