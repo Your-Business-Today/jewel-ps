@@ -2,8 +2,7 @@
 	import { maintenanceServices } from '$lib/site.js';
 	import { reveal } from '$lib/motion.js';
 
-	const emergencyCalloutTitle = '24hr Emergency Callout';
-	const trades = maintenanceServices.filter((service) => service.title !== emergencyCalloutTitle);
+	const trades = maintenanceServices.filter((service) => !service.isEmergencyCallout);
 
 	/** @param {number} position */
 	const numberFor = (position) => String(position + 1).padStart(2, '0');
