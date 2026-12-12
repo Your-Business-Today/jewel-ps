@@ -1,38 +1,40 @@
 # Refactor audit
 
-Generated 2026-12-06 01:48 UTC.
+Generated 2026-12-12 02:10 UTC.
 
 ## Headline
 
-**Code quality score 89.7%.** **18 of 297 source files are over the 100-line limit (6.1%)**; the worst file is 321 lines.
+**Code quality score 89.9%.** **18 of 296 source files are over the 100-line limit (6.1%)**; the worst file is 321 lines.
 
 ## Code quality score
 
 | Element | Reading | Score | Weight | 0% at |
 | --- | --- | --- | --- | --- |
-| **Standard baseline checks** | | **88.4%** | **60** | |
-| Files over the line limit | 18 in 297 files | 87.9% | 10 | 50% of files |
+| **Standard baseline checks** | | **88.7%** | **60** | |
+| Files over the line limit | 18 in 296 files | 87.8% | 10 | 50% of files |
 | Worst file, in limits over | 2.21 | 75.4% | 5 | 9 |
-| Functions over the line limit | 7 in 291 functions | 90.4% | 8 | 25% of functions |
-| Else blocks | 3 in 418 branches | 98.6% | 5 | 50% of branches |
+| Functions over the line limit | 6 in 290 functions | 91.7% | 8 | 25% of functions |
+| Else blocks | 3 in 416 branches | 98.6% | 5 | 50% of branches |
 | Duplication % | 0.28 | 98.6% | 8 | 20 |
-| Explanatory comment lines | 88 in 14.9 thousand lines | 88.2% | 4 | 50 per thousand lines |
-| Inline magic values | 62 in 14.9 thousand lines | 79.2% | 4 | 20 per thousand lines |
-| Orphan components and functions | 11 in 421 components and functions | 73.9% | 4 | 10% of components and functions |
-| Long member chain lines | 52 in 14.9 thousand lines | 88.4% | 4 | 30 per thousand lines |
-| Deeply indented lines | 83 in 14.9 thousand lines | 81.4% | 4 | 30 per thousand lines |
-| Overlong function names | 0 in 291 functions | 100.0% | 4 | 10% of functions |
+| Explanatory comment lines | 84 in 14.86 thousand lines | 88.7% | 4 | 50 per thousand lines |
+| Inline magic values | 62 in 14.86 thousand lines | 79.1% | 4 | 20 per thousand lines |
+| Orphan components and functions | 11 in 420 components and functions | 73.8% | 4 | 10% of components and functions |
+| Long member chain lines | 48 in 14.86 thousand lines | 89.2% | 4 | 30 per thousand lines |
+| Deeply indented lines | 83 in 14.86 thousand lines | 81.4% | 4 | 30 per thousand lines |
+| Overlong function names | 0 in 290 functions | 100.0% | 4 | 10% of functions |
 | **Design pattern file count** | | **100.0%** | **10** | |
 | Files the patterns predict but are missing | 0 in 20 predicted files | 100.0% | 10 | 50% of predicted files |
 | Entities outside their expected file count | not measured | not measured | — | 50% of entities |
-| **Prose** | | **88.4%** | **20** | |
-| Conditions with calls tangled inside calls | 10 in 418 branches | 90.4% | 8 | 25% of branches |
-| Conditions compared to a raw literal | 27 in 418 branches | 74.2% | 6 | 25% of branches |
-| Accessor names that want to be a property | 0 in 291 functions | 100.0% | 6 | 10% of functions |
+| **Prose** | | **88.7%** | **20** | |
+| Conditions with calls tangled inside calls | 10 in 416 branches | 90.4% | 8 | 25% of branches |
+| Conditions compared to a raw literal | 26 in 416 branches | 75.0% | 6 | 25% of branches |
+| Accessor names that want to be a property | 0 in 290 functions | 100.0% | 6 | 10% of functions |
 | **Widget adoption** | | **not measured** | **0** | |
 | Markup written by hand where a widget should be | not measured | not measured | — | 50% of widget slots |
 | **Input validation** | | **not measured** | **0** | |
 | Doors that write without checking their input against the columns | not measured | not measured | — | 50% of write doors |
+| **Connector coverage** | | **not measured** | **0** | |
+| Commands the site offers that the connector does not | not measured | not measured | — | 50% of site commands |
 
 Each element scores 100% with no offenders and falls in a straight line to 0% when its offenders, measured against the size of the codebase, reach the figure in the last column. The score is the weighted average of the elements that could be measured; an element that could not be measured lends its weight to the rest. Weights and zero points are set in `tools/refactor/rules.json` under `score.elements`. The offenders behind every reading are in `tools/refactor/audit-output/audit.json` once the audit has run there; git ignores it.
 
@@ -40,9 +42,9 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 
 | Area | Files | Of which audited source | Source lines |
 | --- | --- | --- | --- |
-| frontend | 264 | 162 | 8,032 |
+| frontend | 264 | 162 | 8,030 |
 | tooling | 129 | 0 | 0 |
-| shared | 79 | 79 | 3,676 |
+| shared | 78 | 78 | 3,636 |
 | backend | 47 | 47 | 2,929 |
 | tests | 21 | 0 | 0 |
 | docs | 18 | 0 | 0 |
@@ -50,54 +52,56 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | database | 8 | 0 | 0 |
 | api | 8 | 8 | 264 |
 | other | 2 | 1 | 4 |
-| **whole repository** | **590** | **297** | **14,905** |
+| **whole repository** | **589** | **296** | **14,863** |
 
 ## Summary
 
 | Check | Key figures |
 | --- | --- |
-| fileLength | limit: 100, filesOverLimit: 18, totalFiles: 297, totalLines: 14905, worstFileLines: 321, worstFileTimesOverLimit: 2.21 |
-| functionShape | limit: 30, functionsOverLimit: 7, totalFunctions: 291, elseBlocks: 3, ifBlocks: 418, measurementIsHeuristic: True |
+| fileLength | limit: 100, filesOverLimit: 18, totalFiles: 296, totalLines: 14863, worstFileLines: 321, worstFileTimesOverLimit: 2.21 |
+| functionShape | limit: 30, functionsOverLimit: 6, totalFunctions: 290, elseBlocks: 3, ifBlocks: 416, measurementIsHeuristic: True |
 | functionNames | overlongFunctionNames: 0, maxWords: 5, maxLength: 40 |
 | accessorNames | gluedAccessorNames: 0, measurementIsHeuristic: True |
-| duplication | clones: 3, duplicatedLines: 52, totalLines: 18833, duplicatedPercentage: 0.28 |
+| duplication | clones: 3, duplicatedLines: 52, totalLines: 18779, duplicatedPercentage: 0.28 |
 | naming | bannedAbbreviationHits: 145, unprefixedBooleans: 26 |
-| comments | explanatoryCommentLines: 88, filesWithComments: 24, taskMarkers: 0 |
+| comments | explanatoryCommentLines: 84, filesWithComments: 23, taskMarkers: 0 |
 | magicValues | inlineHexColours: 57, inlineStyleAttributes: 5, repeatedStringLiterals: 0 |
-| prose | longMemberChainLines: 52, deeplyIndentedLines: 83, overlongLines: 288, measurementIsHeuristic: True |
-| conditions | tangledConditionLines: 10, literalComparisonLines: 27, measurementIsHeuristic: True |
-| orphans | orphanFunctions: 0, functionsExamined: 291 |
+| prose | longMemberChainLines: 48, deeplyIndentedLines: 83, overlongLines: 288, measurementIsHeuristic: True |
+| conditions | tangledConditionLines: 10, literalComparisonLines: 26, measurementIsHeuristic: True |
+| orphans | orphanFunctions: 0, functionsExamined: 290 |
 | designPatterns | roleFamilies: 13, predictedFiles: 20, predictedFilesMissing: 0, entities: 0, entitiesOutOfRange: 0, entitiesAccepted: 0, measurementIsHeuristic: True |
 | inventory | pages: 29, components: 130, orphanComponents: 11, averagePageLines: 64 |
 | siteDefinition | skipped: no siteDefinition catalogue in rules.json |
 | inputValidation | schemaTables: 7, limitedColumns: 0, writeDoors: 0, unvalidatedDoors: 0, looserLimits: 0 |
-| fileAreas | totalFiles: 590, frontend: 264, tooling: 129, shared: 79, backend: 47, tests: 21, docs: 18, infrastructure: 14, database: 8, api: 8, other: 2 |
+| connectorCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
+| fileAreas | totalFiles: 589, frontend: 264, tooling: 129, shared: 78, backend: 47, tests: 21, docs: 18, infrastructure: 14, database: 8, api: 8, other: 2 |
 
 ## Against the baseline
 
 | Ratcheted figure | Baseline | Now | Verdict |
 | --- | --- | --- | --- |
-| code quality score | 89.7% | 89.7% | — |
+| code quality score | 89.7% | 89.9% | — |
 | fileLength.filesOverLimit | 18 | 18 | held |
 | fileLength.worstFileLines | 321 | 321 | held |
-| functionShape.functionsOverLimit | 7 | 7 | held |
+| functionShape.functionsOverLimit | 7 | 6 | better |
 | functionShape.elseBlocks | 3 | 3 | held |
 | duplication.duplicatedPercentage | 0.28 | 0.28 | held |
-| comments.explanatoryCommentLines | 88 | 88 | held |
+| comments.explanatoryCommentLines | 88 | 84 | better |
 | magicValues.inlineHexColours | 57 | 57 | held |
 | inventory.orphanComponents | 11 | 11 | held |
 | orphans.orphanFunctions | 0 | 0 | held |
-| prose.longMemberChainLines | 52 | 52 | held |
+| prose.longMemberChainLines | 52 | 48 | better |
 | prose.deeplyIndentedLines | 83 | 83 | held |
 | functionNames.overlongFunctionNames | 0 | 0 | held |
 | accessorNames.gluedAccessorNames | 0 | 0 | held |
 | conditions.tangledConditionLines | 10 | 10 | held |
-| conditions.literalComparisonLines | 27 | 27 | held |
+| conditions.literalComparisonLines | 27 | 26 | better |
 | designPatterns.predictedFilesMissing | 0 | 0 | held |
 | siteDefinition.handRolledElements | None | None | — |
 | siteDefinition.boxedContentWidgets | None | None | — |
 | inputValidation.unvalidatedDoors | 0 | 0 | held |
 | inputValidation.looserLimits | 0 | 0 | held |
+| connectorCoverage.commandsWithoutConnector | None | None | — |
 
 ## Worst files by length
 
