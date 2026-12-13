@@ -7,21 +7,24 @@ Follows the Jewel Enterprise Brand Guidelines 2026 (PS Blue `#135EAA`, Jewel Gol
 
 | Route | What's there |
 | --- | --- |
-| `/` | Sticky parallax hero the page slides over, services, intro + count-up stats, scroll-progress process, trades index, testimonials, Ecologi, CTA |
+| `/` | Interactive three.js jewel hero (`src/lib/components/jewel/`) the page slides over, services, intro + count-up stats, scroll-progress process, trades index, testimonials with the Google rating, Ecologi, CTA |
 | `/about` | Story, mission, CEO quote, four brand values, Ecologi, testimonials |
-| `/refurbishment` | Kitchens, bathrooms, carpentry & joinery, tiling, decoration |
-| `/maintenance` | All 17 maintenance services, managing-agent support |
+| `/refurbishment` | Kitchens, bathrooms, carpentry & joinery, tiling, decoration, completed projects |
+| `/maintenance` | All 17 maintenance services, commercial cleaning, managing-agent support, completed projects |
+| `/building-safety` | Building safety (BSR) work across refurbishment and maintenance |
 | `/emergency` | 24/7 emergency callout: leaks, roof repairs, make-safe, board-up, drying |
 | `/insurance-claims` | How Jewel handles insurance claims, for insurers and loss adjusters |
 | `/managing-agents` | Portfolio maintenance for managing agents and block managers, Chiltern Court |
 | `/fire-flood-restoration` | Restoration services, four-step claims process |
-| `/contact` | Contact cards, map, enquiry form (server action), FAQs |
+| `/contact` | Contact cards, emergency call panel, the guided callout and quote request with photos (server action), FAQs |
 | `/brochure` | The active brochure from the admin builder, viewable as A4 pages + "Download PDF" |
 | `/rtw` | Right to Work check tool (internal compliance; noindex, blocked in robots.txt) |
 | `/privacy` | Privacy notice |
+| `/terms` | Consumer terms and conditions, with the cancellation form |
+| `/business-terms` | Business terms and conditions |
 | `/sitemap.xml`, `/robots.txt` | Generated |
 
-Old Webflow URLs (`/about-us-jewel-property-serve.html` etc.) 301-redirect to the new routes via `vercel.json`.
+Old Webflow URLs (`/about-us-jewel-property-serve.html` etc.) 301-redirect to the new routes, from the list in `src/lib/server/old-addresses.js`, applied in `src/hooks.server.js`.
 
 ## Where things live
 
@@ -29,7 +32,7 @@ Old Webflow URLs (`/about-us-jewel-property-serve.html` etc.) 301-redirect to th
 - **Brand colours / fonts** — `tailwind.config.js` and `src/app.css`.
 - **Motion** — `src/lib/motion.js` (`reveal`, `parallax`, `countUp` actions + lazy-loaded GSAP). Everything respects `prefers-reduced-motion`.
 - **Header / footer / mobile menu / sticky call bar** — `src/routes/+layout.svelte`.
-- **Shared sections** — `src/lib/components/` (PageHero, Testimonials, CtaBand, Faq, Accreditations, Seo, Icon, Facets).
+- **Shared sections** — `src/lib/components/` (PageHero, Testimonials, GoogleRating, CtaBand, Faq, Accreditations, Seo, Icon), with each page's own parts in a folder beside them (`home/`, `contact/`, `maintenance/`, `projects/`, `legal/`, `jewel/`).
 - **Logos** — `static/images/logos/` (from the official logo pack).
 - **Photography** — `static/images/photos/` (self-hosted asset library recovered from the old Webflow site); the picker groups live in `src/lib/data/photos.js`.
 - **Brochure builder** — templates & default content in `src/lib/brochure/`, A4 page renderers in `src/lib/components/brochure/`, data access in `src/lib/server/brochures.js`, PDF rendering in `src/lib/server/pdf.js`.
@@ -37,7 +40,7 @@ Old Webflow URLs (`/about-us-jewel-property-serve.html` etc.) 301-redirect to th
 
 ## Admin area
 
-There's a full admin at **`/admin`** (discreet link in the footer, `noindex`, blocked in `robots.txt`) — the same
+There's a full admin at **`/admin`** (not linked from the public site, `noindex`, blocked in `robots.txt`) — the same
 structure and look as the jewelbb.co.uk admin:
 
 - **Enquiries** — every contact-form submission is stored in Supabase and shown as an inbox: unread badge, open to read
@@ -56,6 +59,10 @@ structure and look as the jewelbb.co.uk admin:
 - **Reviews** — ask a past client for a Google review: name, email and (optionally) the work done. They get a short
   email via Resend with a button to our Google review page; replies go to `enquiries@`. Every request is listed
   (`review_requests` table) and a second ask to the same address needs a tick, so nobody is asked twice by accident.
+- **Text and Photos** — change the words and photos on the site's pages without a code change.
+- **Projects** — the completed projects shown on the refurbishment and maintenance pages.
+- **Accreditations** — the schemes shown on the site with their expiry dates. A daily Vercel cron
+  (`/api/cron/accreditation-expiry`, 07:00 UTC) emails the office before one expires.
 - **RTW checks** — every Right to Work check completed at `/rtw` (Jeremy's guided check tool, entity `JPS`) is logged
   to a register viewable here; the tool's copy-row and print outputs are unchanged.
 - **Login** — one shared username/password from env vars, held in a signed `httpOnly` cookie for 8 hours. No accounts
@@ -99,6 +106,14 @@ named `YYYY-MM-DD-<what-it-does>.sql`: when a pull request merges, the `run migr
 filename order and one transaction each, against the repository secret `SUPABASE_DB_URL`. Nothing under `supabase/` is
 ever run by it, and a file already on `main` never runs again.
 
+| File in `migrations/` | Adds |
+| --- | --- |
+| `2026-11-04-review-requests.sql` | `review_requests` (Google review asks) |
+| `2026-11-13-accreditations.sql` | `accreditations` (schemes and their expiry dates) |
+| `2026-11-13-site-photos.sql` | `site_photos` (page photos changed from the admin) |
+| `2026-11-13-site-text.sql` | `site_text` (page text changed from the admin) |
+| `2026-11-23-completed-projects.sql` | `completed_projects` |
+
 ## Security
 
 **Database.** Every table has row-level security enabled with **no policies**. The site's server code authenticates
@@ -123,33 +138,38 @@ logs as `Admin login failed for <ip>` / `Admin login refused for <ip>`.
 To sign every admin out at once (e.g. after a shared laptop goes missing), change `ADMIN_SESSION_SECRET` in Vercel and
 redeploy.
 
-## Launch checklist
+## Settings on Vercel
 
-1. **Photography** — ✅ done: the full image library from the old site now lives in `static/images/photos/` and
-   `VITE_IMG_BASE=/images/photos` is set in `.env` — remember to set the same variable in Vercel so the deployed site
-   self-hosts too. (`scripts/fetch-assets.sh` remains only as a fallback.)
+The site is live at jewelps.co.uk. These are the settings it reads, and what each switches on.
+
+1. **Photography** — `VITE_IMG_BASE=/images/photos` makes the site serve the photo library from
+   `static/images/photos/`. (`scripts/fetch-assets.sh` remains only as a fallback.)
 2. **Contact form email** — enquiries are emailed via [Resend](https://resend.com) (the `jewelps.co.uk` domain is
    verified there). Set `RESEND_API_KEY` in Vercel → Settings → Environment Variables; optionally `CONTACT_TO_EMAIL`
    (default `enquiries@jewelps.co.uk`) and `CONTACT_FROM_EMAIL` (default `website@jewelps.co.uk` — must be on the
    verified domain). Emails have Reply-To set to the enquirer, so replying answers them directly. The old
    `FORM_WEBHOOK_URL` (n8n) path still works as an optional extra. With nothing configured, the form shows an
    "email us instead" fallback with a pre-filled mailto.
-3. **Geom Graphic** — the licensed body font isn't in the repo; Outfit is the stand-in. Drop the `.woff2` files into `static/fonts/` and uncomment the `GEOM` block at the top of `src/app.css`.
-4. **Terms & conditions** — `static/documents/terms-and-conditions.pdf` is a client-facing Terms of Business (v1.0, Aug 2026) written for the new site; the source is `scripts/terms-and-conditions.html` — edit it and re-export to PDF from a browser (Print → Save as PDF, A4, background graphics on). Have it checked before launch.
-5. **Domain** — point `jewelps.co.uk` at Vercel under Project → Settings → Domains.
-6. **Google Analytics** — set `PUBLIC_GA_MEASUREMENT_ID` (the GA4 Measurement ID, `G-…`) in Vercel → Settings →
+3. **Geom Graphic** — still to do: the licensed body font isn't in the repo; Outfit is the stand-in. Drop the `.woff2` files into `static/fonts/` and uncomment the `GEOM` block at the top of `src/app.css`.
+4. **Google Analytics** — set `PUBLIC_GA_MEASUREMENT_ID` (the GA4 Measurement ID, `G-…`) in Vercel → Settings →
    Environment Variables and redeploy. Until it is set nothing loads and no banner shows. Once set, visitors are asked
    once whether they accept analytics cookies (`src/lib/components/analytics/`); Google's tag loads only after they
    accept, and "Cookie choices" in the footer lets them change their mind. Two events are sent: `generate_lead` when the
    contact form is sent and `phone_tap` when a phone number is tapped, each with the page it happened on. Mark
    `generate_lead` as a key event in GA4 so it counts as a conversion. The privacy notice must describe the analytics
    before the variable is set.
-7. **Google reviews** — set `GOOGLE_PLACE_ID` (the Business Profile's Place ID, the part after `placeid=` in its
+5. **Google reviews** — set `GOOGLE_PLACE_ID` (the Business Profile's Place ID, the part after `placeid=` in its
    "Ask for reviews" link) and `GOOGLE_PLACES_API_KEY` (a Google Cloud key with Places API (New) enabled, restricted
    to that API) in Vercel → Settings → Environment Variables and redeploy. With both, the homepage shows the live star
    rating and review count beside the testimonials (`src/lib/server/google-reviews.js`, read at most every six hours).
    The Place ID alone gives the "Review us on Google" link and lets the office send review requests from
    `/admin/reviews`. Neither set, the homepage shows neither.
+6. **Accreditation reminders** — `CRON_SECRET` signs Vercel's daily call to the reminder; until it is set, only
+   Vercel's own scheduler is let in.
+
+The terms are the `/terms` and `/business-terms` pages. `static/documents/terms-and-conditions.pdf` (from
+`scripts/terms-and-conditions.html`) is the August 2026 draft they replaced, kept only for anything that still links
+to it.
 
 The business details Google reads (address, phone, office hours, 24/7 emergency line, areas served and every service)
 are LocalBusiness structured data built from `src/lib/site.js` by `src/lib/seo/` and rendered on every public page.
