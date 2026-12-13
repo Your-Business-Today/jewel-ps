@@ -1,6 +1,6 @@
 # Refactor audit
 
-Generated 2026-12-12 02:10 UTC.
+Generated 2026-12-13 07:53 UTC.
 
 ## Headline
 
@@ -35,6 +35,7 @@ Generated 2026-12-12 02:10 UTC.
 | Doors that write without checking their input against the columns | not measured | not measured | — | 50% of write doors |
 | **Connector coverage** | | **not measured** | **0** | |
 | Commands the site offers that the connector does not | not measured | not measured | — | 50% of site commands |
+| Commands the connector offers that the site does not | not measured | not measured | — | 50% of connector commands |
 
 Each element scores 100% with no offenders and falls in a straight line to 0% when its offenders, measured against the size of the codebase, reach the figure in the last column. The score is the weighted average of the elements that could be measured; an element that could not be measured lends its weight to the rest. Weights and zero points are set in `tools/refactor/rules.json` under `score.elements`. The offenders behind every reading are in `tools/refactor/audit-output/audit.json` once the audit has run there; git ignores it.
 
@@ -43,16 +44,16 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | Area | Files | Of which audited source | Source lines |
 | --- | --- | --- | --- |
 | frontend | 264 | 162 | 8,030 |
-| tooling | 129 | 0 | 0 |
+| tooling | 133 | 0 | 0 |
 | shared | 78 | 78 | 3,636 |
 | backend | 47 | 47 | 2,929 |
-| tests | 21 | 0 | 0 |
+| tests | 22 | 0 | 0 |
 | docs | 18 | 0 | 0 |
 | infrastructure | 14 | 0 | 0 |
 | database | 8 | 0 | 0 |
 | api | 8 | 8 | 264 |
-| other | 2 | 1 | 4 |
-| **whole repository** | **589** | **296** | **14,863** |
+| other | 1 | 1 | 4 |
+| **whole repository** | **593** | **296** | **14,863** |
 
 ## Summary
 
@@ -74,34 +75,36 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | siteDefinition | skipped: no siteDefinition catalogue in rules.json |
 | inputValidation | schemaTables: 7, limitedColumns: 0, writeDoors: 0, unvalidatedDoors: 0, looserLimits: 0 |
 | connectorCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
-| fileAreas | totalFiles: 589, frontend: 264, tooling: 129, shared: 78, backend: 47, tests: 21, docs: 18, infrastructure: 14, database: 8, api: 8, other: 2 |
+| siteCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
+| fileAreas | totalFiles: 593, frontend: 264, tooling: 133, shared: 78, backend: 47, tests: 22, docs: 18, infrastructure: 14, database: 8, api: 8, other: 1 |
 
 ## Against the baseline
 
 | Ratcheted figure | Baseline | Now | Verdict |
 | --- | --- | --- | --- |
-| code quality score | 89.7% | 89.9% | — |
+| code quality score | 89.9% | 89.9% | — |
 | fileLength.filesOverLimit | 18 | 18 | held |
 | fileLength.worstFileLines | 321 | 321 | held |
-| functionShape.functionsOverLimit | 7 | 6 | better |
+| functionShape.functionsOverLimit | 6 | 6 | held |
 | functionShape.elseBlocks | 3 | 3 | held |
 | duplication.duplicatedPercentage | 0.28 | 0.28 | held |
-| comments.explanatoryCommentLines | 88 | 84 | better |
+| comments.explanatoryCommentLines | 84 | 84 | held |
 | magicValues.inlineHexColours | 57 | 57 | held |
 | inventory.orphanComponents | 11 | 11 | held |
 | orphans.orphanFunctions | 0 | 0 | held |
-| prose.longMemberChainLines | 52 | 48 | better |
+| prose.longMemberChainLines | 48 | 48 | held |
 | prose.deeplyIndentedLines | 83 | 83 | held |
 | functionNames.overlongFunctionNames | 0 | 0 | held |
 | accessorNames.gluedAccessorNames | 0 | 0 | held |
 | conditions.tangledConditionLines | 10 | 10 | held |
-| conditions.literalComparisonLines | 27 | 26 | better |
+| conditions.literalComparisonLines | 26 | 26 | held |
 | designPatterns.predictedFilesMissing | 0 | 0 | held |
 | siteDefinition.handRolledElements | None | None | — |
 | siteDefinition.boxedContentWidgets | None | None | — |
 | inputValidation.unvalidatedDoors | 0 | 0 | held |
 | inputValidation.looserLimits | 0 | 0 | held |
 | connectorCoverage.commandsWithoutConnector | None | None | — |
+| siteCoverage.commandsWithoutSite | None | None | — |
 
 ## Worst files by length
 
