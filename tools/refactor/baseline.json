@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T02:10:24+00:00",
-  "kitVersion": "1.62.0",
+  "generatedAt": "2026-12-13T07:53:55+00:00",
+  "kitVersion": "1.66.0",
   "score": {
     "overall": 89.9,
     "groups": [
@@ -259,6 +259,17 @@
         "isMeasured": false,
         "offenders": null,
         "score": null
+      },
+      {
+        "key": "commandsWithoutSite",
+        "label": "Commands the connector offers that the site does not",
+        "group": "Connector coverage",
+        "weight": 8,
+        "zeroAt": 0.5,
+        "unit": "connector commands",
+        "isMeasured": false,
+        "offenders": null,
+        "score": null
       }
     ]
   },
@@ -351,18 +362,21 @@
     "connectorCoverage": {
       "skipped": "no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there"
     },
+    "siteCoverage": {
+      "skipped": "no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there"
+    },
     "fileAreas": {
-      "totalFiles": 589,
+      "totalFiles": 593,
       "frontend": 264,
-      "tooling": 129,
+      "tooling": 133,
       "shared": 78,
       "backend": 47,
-      "tests": 21,
+      "tests": 22,
       "docs": 18,
       "infrastructure": 14,
       "database": 8,
       "api": 8,
-      "other": 2
+      "other": 1
     }
   },
   "details": {
@@ -2656,20 +2670,29 @@
         "withoutConnector": []
       }
     },
+    "siteCoverage": {
+      "name": "siteCoverage",
+      "summary": {
+        "skipped": "no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there"
+      },
+      "offenders": {
+        "withoutSite": []
+      }
+    },
     "fileAreas": {
       "name": "fileAreas",
       "summary": {
-        "totalFiles": 589,
+        "totalFiles": 593,
         "frontend": 264,
-        "tooling": 129,
+        "tooling": 133,
         "shared": 78,
         "backend": 47,
-        "tests": 21,
+        "tests": 22,
         "docs": 18,
         "infrastructure": 14,
         "database": 8,
         "api": 8,
-        "other": 2
+        "other": 1
       },
       "offenders": [
         {
@@ -2680,7 +2703,7 @@
         },
         {
           "area": "tooling",
-          "files": 129,
+          "files": 133,
           "sourceFiles": 0,
           "sourceLines": 0
         },
@@ -2698,7 +2721,7 @@
         },
         {
           "area": "tests",
-          "files": 21,
+          "files": 22,
           "sourceFiles": 0,
           "sourceLines": 0
         },
@@ -2728,7 +2751,7 @@
         },
         {
           "area": "other",
-          "files": 2,
+          "files": 1,
           "sourceFiles": 1,
           "sourceLines": 4
         }
