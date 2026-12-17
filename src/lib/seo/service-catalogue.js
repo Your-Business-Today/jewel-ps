@@ -1,11 +1,14 @@
-import { site, services, refurbServices, maintenanceServices, restorationServices } from '$lib/site.js';
+import { site, refurbServices, maintenanceServices, restorationServices } from '$lib/site.js';
+import { services } from '$lib/content/services.js';
 import { emergencyServices } from '$lib/content/emergency.js';
+import { cleaningServices } from '$lib/content/cleaning.js';
 
 /** @type {Record<string, { title: string }[]>} */
 const servicesByArea = {
 	refurbishment: refurbServices,
 	maintenance: maintenanceServices,
 	restoration: restorationServices,
+	cleaning: cleaningServices,
 	emergency: emergencyServices
 };
 

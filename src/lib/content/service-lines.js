@@ -1,14 +1,14 @@
 export const serviceLinesIntro = {
 	kicker: 'What we do',
-	title: 'Four service lines, one team.',
-	text: 'Jewel Property Serve began in maintenance and has grown with its clients. Today the same team looks after buildings from day-to-day upkeep to high-end refurbishment, insurance reinstatement and building safety.'
+	title: 'Six service lines, one team.',
+	text: 'Jewel Property Serve began in maintenance and has grown with its clients. Today the same team looks after buildings from day-to-day upkeep, cleaning and small jobs to high-end refurbishment and insurance reinstatement, with building safety running through all of it.'
 };
 
 export const serviceLines = [
 	{
 		icon: 'wrench',
 		title: 'Maintenance',
-		text: 'Planned and reactive maintenance across every trade, including commercial cleaning, air conditioning, plumbing and electrical, with a 24-hour emergency callout.',
+		text: 'Planned and reactive maintenance across every trade, including air conditioning, plumbing and electrical, with a 24-hour emergency callout.',
 		href: '/maintenance'
 	},
 	{
@@ -28,5 +28,17 @@ export const serviceLines = [
 		title: 'Building Safety Regulator (BSR)',
 		text: 'Support for owners of higher-risk buildings through Building Safety Regulator applications, spanning the refurbishment and maintenance work they cover.',
 		href: '/building-safety'
+	},
+	{
+		icon: 'droplets',
+		title: 'Cleaning',
+		text: 'Contract office cleaning, communal areas in managed blocks, deep cleans and specialist exterior cleaning, booked through the same service desk.',
+		href: '/maintenance#cleaning'
+	},
+	{
+		icon: 'hammer',
+		title: 'Handyman',
+		text: 'One trusted, vetted pair of hands for the small jobs around a home or building: repairs, fitting, hanging and odd jobs, without waiting for a full project.',
+		href: '/contact#request'
 	}
 ];

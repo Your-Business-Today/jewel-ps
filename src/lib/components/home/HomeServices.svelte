@@ -1,5 +1,5 @@
 <script>
-	import { services } from '$lib/site.js';
+	import { services } from '$lib/content/services.js';
 	import { reveal } from '$lib/motion.js';
 	import { shapeForService } from '$lib/jewel/jewel-shapes.js';
 	import { centredInView } from '$lib/jewel/centred-in-view.js';

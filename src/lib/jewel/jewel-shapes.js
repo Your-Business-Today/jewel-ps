@@ -14,5 +14,8 @@ export const shapeForService = {
 	refurbishment: 'townhouse',
 	maintenance: 'turningGear',
 	restoration: 'waterDrop',
+	'building-safety': 'townhouse',
+	cleaning: 'brilliantJewel',
+	handyman: 'turningGear',
 	contact: 'haloedJewel'
 };

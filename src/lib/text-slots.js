@@ -1,4 +1,5 @@
-import { services, refurbServices, maintenanceServices, values, leadership, ecologi } from '$lib/site.js';
+import { refurbServices, maintenanceServices, values, leadership, ecologi } from '$lib/site.js';
+import { services } from '$lib/content/services.js';
 
 /** How much a slot holds: a line for a headline, a paragraph for anything longer. */
 export const TextKinds = { line: 'line', paragraph: 'paragraph' };
@@ -13,7 +14,7 @@ const slugOf = (title) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replac
 
 /** @type {TextSlot[]} */
 const pageHeroes = [
-	{ slot: 'about.hero.title', page: 'About', label: 'Headline', kind: TextKinds.line, text: "Maintenance, refurbishment, insurance works and building safety." },
+	{ slot: 'about.hero.title', page: 'About', label: 'Headline', kind: TextKinds.line, text: "Maintenance, cleaning, handyman, refurbishment and insurance works, with Building Safety." },
 	{ slot: 'about.hero.lede', page: 'About', label: 'Introduction under the headline', kind: TextKinds.paragraph, text: "A family business caring for properties across London and the South East, from day-to-day upkeep to high-end refurbishment, with the reliability and care clients have trusted for over two decades." },
 	{ slot: 'refurbishment.hero.title', page: 'Refurbishment', label: 'Headline', kind: TextKinds.line, text: "From concept to completion." },
 	{ slot: 'refurbishment.hero.lede', page: 'Refurbishment', label: 'Introduction under the headline', kind: TextKinds.paragraph, text: "Renovation and refurbishment by skilled professionals, with bespoke solutions for residential and commercial property. We work with you from first consultation to final finish." },
