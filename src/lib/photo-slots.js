@@ -1,4 +1,5 @@
-import { img, services, refurbServices, ecologi } from '$lib/site.js';
+import { img, refurbServices, ecologi } from '$lib/site.js';
+import { services } from '$lib/content/services.js';
 
 /** @typedef {{ slot: string, page: string, label: string, image: string }} PhotoSlot */
 
