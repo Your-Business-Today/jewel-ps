@@ -15,7 +15,7 @@
 
 <Seo
 	title="About us"
-	description="Jewel Property Serve is a family business covering maintenance and commercial cleaning, high-end refurbishment, fire and flood insurance works and Building Safety Regulator support across London and the South East for more than 20 years."
+	description="Jewel Property Serve is a family business covering maintenance, commercial cleaning, handyman work, high-end refurbishment, fire and flood insurance works and Building Safety Regulator support across London and the South East for more than 20 years."
 />
 
 <PageHero

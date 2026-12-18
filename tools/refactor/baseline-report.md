@@ -1,6 +1,6 @@
 # Refactor audit
 
-Generated 2026-12-16 08:16 UTC.
+Generated 2026-12-17 00:26 UTC.
 
 ## Headline
 
@@ -36,6 +36,8 @@ Generated 2026-12-16 08:16 UTC.
 | **Connector coverage** | | **not measured** | **0** | |
 | Commands the site offers that the connector does not | not measured | not measured | — | 50% of site commands |
 | Commands the connector offers that the site does not | not measured | not measured | — | 50% of connector commands |
+| **Story** | | **not measured** | **0** | |
+| Places the code does not read as its story | not measured | not measured | — | 5 per thousand lines read |
 
 Each element scores 100% with no offenders and falls in a straight line to 0% when its offenders, measured against the size of the codebase, reach the figure in the last column. The score is the weighted average of the elements that could be measured; an element that could not be measured lends its weight to the rest. Weights and zero points are set in `tools/refactor/rules.json` under `score.elements`. The offenders behind every reading are in `tools/refactor/audit-output/audit.json` once the audit has run there; git ignores it.
 
@@ -76,6 +78,7 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | inputValidation | schemaTables: 7, limitedColumns: 0, writeDoors: 0, unvalidatedDoors: 0, looserLimits: 0 |
 | connectorCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
 | siteCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
+| story | skipped: no readability reading yet: say "Run the readability test" to take one |
 | fileAreas | totalFiles: 597, frontend: 264, tooling: 136, shared: 78, backend: 47, tests: 24, docs: 17, infrastructure: 14, database: 8, api: 8, other: 1 |
 
 ## Against the baseline
