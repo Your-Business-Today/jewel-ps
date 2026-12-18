@@ -1,4 +1,7 @@
 <script>
+	import BackCoverContact from './back-cover/BackCoverContact.svelte';
+	import BackCoverFoot from './back-cover/BackCoverFoot.svelte';
+
 	let { content } = $props();
 	const c = $derived(content);
 </script>
@@ -15,35 +18,10 @@
 
 		<div class="bc__title">{c.title || 'Here When You Need Us'}</div>
 
-		<dl class="bc__contact">
-			{#if c.phone}
-				<dt>TELEPHONE</dt>
-				<dd>{c.phone}</dd>
-			{/if}
-			{#if c.email}
-				<dt>EMAIL</dt>
-				<dd>{c.email}</dd>
-			{/if}
-			{#if c.web}
-				<dt>WEB</dt>
-				<dd>{c.web}</dd>
-			{/if}
-			{#if c.address}
-				<dt>ADDRESS</dt>
-				<dd>{c.address}</dd>
-			{/if}
-		</dl>
+		<BackCoverContact phone={c.phone} email={c.email} web={c.web} address={c.address} />
 	</div>
 
-	<div class="bc__foot">
-		{#if c.services_line}
-			<div class="bc__services">{c.services_line}</div>
-		{/if}
-		<hr class="bc__hair" />
-		{#if c.accreditations_line}
-			<div class="bc__accr">{c.accreditations_line}</div>
-		{/if}
-	</div>
+	<BackCoverFoot servicesLine={c.services_line} accreditationsLine={c.accreditations_line} />
 </div>
 
 <style>
@@ -92,49 +70,5 @@
 		color: #e9edf3;
 		max-width: 120mm;
 		margin-bottom: 18mm;
-	}
-
-	.bc__contact {
-		margin: 0;
-	}
-
-	.bc__contact dt {
-		font-size: 7pt;
-		font-weight: 600;
-		letter-spacing: 0.3em;
-		color: var(--b-gold);
-		margin-bottom: 1.4mm;
-	}
-
-	.bc__contact dd {
-		margin: 0 0 4.5mm;
-		font-size: 10.5pt;
-		color: #dfe5ec;
-	}
-
-	.bc__foot {
-		width: 100%;
-		text-align: center;
-	}
-
-	.bc__services {
-		font-size: 8pt;
-		color: #8b94a1;
-		letter-spacing: 0.04em;
-		margin-bottom: 4mm;
-	}
-
-	.bc__hair {
-		width: 100%;
-		border: 0;
-		height: 0.3mm;
-		background: color-mix(in srgb, var(--b-gold) 55%, transparent);
-		margin: 0 0 4mm;
-	}
-
-	.bc__accr {
-		font-size: 6.4pt;
-		color: #7d8794;
-		letter-spacing: 0.05em;
 	}
 </style>

@@ -1,5 +1,7 @@
 <script>
 	import BImg from './BImg.svelte';
+	import ProjectFeatures from './project-detail/ProjectFeatures.svelte';
+	import ProjectStats from './project-detail/ProjectStats.svelte';
 
 	let { content } = $props();
 	const c = $derived(content);
@@ -29,29 +31,11 @@
 		</div>
 
 		{#if features.length}
-			<div class="pd__features">
-				<hr class="pd__hair" />
-				<p class="pd__flabel">KEY FEATURES</p>
-				<ul>
-					{#each features as f (f)}
-						<li>— {f}</li>
-					{/each}
-				</ul>
-			</div>
+			<ProjectFeatures {features} />
 		{/if}
 
 		{#if c.value || c.duration}
-			<hr class="pd__hair" />
-			<div class="pd__stats">
-				<div class="pd__stat">
-					<p class="pd__flabel">PROJECT VALUE</p>
-					<div class="pd__statbox">{String(c.value ?? '')}</div>
-				</div>
-				<div class="pd__stat">
-					<p class="pd__flabel">PROJECT DURATION</p>
-					<div class="pd__statbox">{String(c.duration ?? '')}</div>
-				</div>
-			</div>
+			<ProjectStats value={String(c.value ?? '')} duration={String(c.duration ?? '')} />
 		{/if}
 	</div>
 </div>
@@ -105,51 +89,5 @@
 
 	.pd__body p {
 		margin: 0 0 3.4mm;
-	}
-
-	.pd__features {
-		margin-top: 4mm;
-	}
-
-	.pd__hair {
-		border: 0;
-		height: 0.3mm;
-		background: color-mix(in srgb, var(--b-accent) 45%, transparent);
-		margin: 4.5mm 0 3.5mm;
-	}
-
-	.pd__flabel {
-		font-size: 7pt;
-		font-weight: 600;
-		letter-spacing: 0.22em;
-		color: var(--b-accent);
-		margin: 0 0 2.4mm;
-	}
-
-	.pd__features ul {
-		list-style: none;
-		margin: 0;
-		padding: 0 0 0 2mm;
-	}
-
-	.pd__features li {
-		font-size: 8.4pt;
-		line-height: 1.65;
-		color: var(--b-ink-soft);
-	}
-
-	.pd__stats {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
-		column-gap: 6mm;
-	}
-
-	.pd__statbox {
-		background: #e9eef6;
-		border: 0.25mm solid #d3deec;
-		padding: 3.4mm 3mm;
-		font-size: 8.4pt;
-		font-weight: 600;
-		color: var(--b-ink);
 	}
 </style>

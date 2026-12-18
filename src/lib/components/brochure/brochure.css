@@ -133,6 +133,21 @@
 	margin: 0 0 3.2mm;
 }
 
+.b-hairline {
+	border: 0;
+	height: 0.3mm;
+	background: color-mix(in srgb, var(--b-accent) 45%, transparent);
+	margin: 4.5mm 0 3.5mm;
+}
+
+.b-field-label {
+	font-size: 7pt;
+	font-weight: 600;
+	letter-spacing: 0.22em;
+	color: var(--b-accent);
+	margin: 0 0 2.4mm;
+}
+
 /* ---- Footer band --------------------------------------------------------- */
 .bpage__num {
 	position: absolute;
