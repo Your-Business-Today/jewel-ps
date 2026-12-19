@@ -9,12 +9,12 @@
 	import Accreditations from '$lib/components/Accreditations.svelte';
 	import CtaBand from '$lib/components/CtaBand.svelte';
 	import CompletedProjects from '$lib/components/projects/CompletedProjects.svelte';
-	import CleaningServices from '$lib/components/maintenance/CleaningServices.svelte';
+	import SameServiceDesk from '$lib/components/maintenance/SameServiceDesk.svelte';
 </script>
 
 <Seo
 	title="Maintenance services"
-	description="Planned and reactive property maintenance and commercial cleaning across London and the South East — electrical, plumbing, HVAC, roofing, glazing, compliance testing and a 24-hour emergency callout."
+	description="Planned and reactive property maintenance across London and the South East — electrical, plumbing, HVAC, roofing, glazing, compliance testing and a 24-hour emergency callout."
 />
 
 <PageHero
@@ -70,7 +70,7 @@
 	</div>
 </section>
 
-<CleaningServices />
+<SameServiceDesk />
 
 <section class="bg-night py-24 sm:py-32">
 	<div class="container-site">

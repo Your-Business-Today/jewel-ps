@@ -50,7 +50,7 @@ export const services = [
 		id: 'cleaning',
 		index: '05',
 		title: 'Cleaning',
-		href: '/maintenance#cleaning',
+		href: '/cleaning',
 		image: img('Property-Maintenance.jpg'),
 		icon: 'droplets',
 		short: 'Commercial, communal & deep cleaning.',
@@ -61,12 +61,12 @@ export const services = [
 		id: 'handyman',
 		index: '06',
 		title: 'Handyman',
-		href: '/contact#request',
+		href: '/handyman',
 		image: img('Carpentry-and-Joinery.png'),
 		icon: 'hammer',
-		short: 'Small jobs and repairs, done properly.',
+		short: 'A named handyman for your buildings.',
 		blurb:
-			'One trusted, vetted pair of hands for the small jobs around a home or building: repairs, fitting, hanging and odd jobs.'
+			'One named handyman on regular agreed days, keeping on top of the small jobs across your buildings, backed by the full team of trades.'
 	},
 	{
 		id: 'emergency',

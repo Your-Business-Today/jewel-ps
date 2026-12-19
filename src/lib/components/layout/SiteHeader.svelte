@@ -15,9 +15,9 @@
 
 		<HeaderNav />
 
-		<div class="hidden items-center gap-7 lg:flex">
-			<a href={contact.phoneHref} class="font-display text-[15px] font-semibold text-white transition hover:text-gold">{contact.phone}</a>
-			<a href="/contact" class="btn-gold !px-6 !py-3">Free quote</a>
+		<div class="hidden items-center gap-7 xl:flex">
+			<a href={contact.phoneHref} class="hidden whitespace-nowrap font-display text-[15px] font-semibold text-white transition hover:text-gold min-[1700px]:inline">{contact.phone}</a>
+			<a href="/contact" class="btn-gold whitespace-nowrap !px-6 !py-3">Free quote</a>
 		</div>
 
 		<MenuButton {menuOpen} ontoggle={ontogglemenu} />

@@ -1,11 +1,13 @@
 <script>
 	import { reveal } from '$lib/motion.js';
 
-	/** @type {{ steps: { step: string, title: string, text: string }[] }} */
-	let { steps } = $props();
+	const columnsAcross = { 3: 'lg:grid-cols-3', 4: 'lg:grid-cols-4' };
+
+	/** @type {{ steps: { step: string, title: string, text: string }[], across?: keyof typeof columnsAcross }} */
+	let { steps, across = 4 } = $props();
 </script>
 
-<ol class="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4" use:reveal={{ stagger: true }}>
+<ol class="mt-14 grid gap-5 md:grid-cols-2 {columnsAcross[across]}" use:reveal={{ stagger: true }}>
 	{#each steps as step}
 		<li class="card relative p-8">
 			<span class="font-display text-4xl font-semibold text-gold/50">{step.step}</span>

@@ -33,12 +33,12 @@ export const serviceLines = [
 		icon: 'droplets',
 		title: 'Cleaning',
 		text: 'Contract office cleaning, communal areas in managed blocks, deep cleans and specialist exterior cleaning, booked through the same service desk.',
-		href: '/maintenance#cleaning'
+		href: '/cleaning'
 	},
 	{
 		icon: 'hammer',
 		title: 'Handyman',
-		text: 'One trusted, vetted pair of hands for the small jobs around a home or building: repairs, fitting, hanging and odd jobs, without waiting for a full project.',
-		href: '/contact#request'
+		text: 'A dedicated handyman for managed buildings: one named handyman on regular agreed days, catching the small jobs before they turn into bigger ones, with homes looked after too.',
+		href: '/handyman'
 	}
 ];

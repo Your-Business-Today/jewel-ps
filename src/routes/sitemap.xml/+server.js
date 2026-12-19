@@ -7,6 +7,8 @@ const pages = [
 	{ path: '/about', priority: '0.8' },
 	{ path: '/refurbishment', priority: '0.9' },
 	{ path: '/maintenance', priority: '0.9' },
+	{ path: '/cleaning', priority: '0.9' },
+	{ path: '/handyman', priority: '0.9' },
 	{ path: '/fire-flood-restoration', priority: '0.9' },
 	{ path: '/managing-agents', priority: '0.8' },
 	{ path: '/emergency', priority: '0.9' },
