@@ -194,84 +194,89 @@ Push to GitHub, import the repo in Vercel (framework auto-detects as SvelteKit),
 ## Code quality
 
 <table><tr><td align="center">
-<strong>Code quality score</strong><h2>89.7%</h2>
-<sub>measured 2026-11-23 · project-process kit 1.55.0</sub>
+<strong>Code quality score</strong><h2>91.2%</h2>
+<sub>measured 2026-12-18 · project-process kit 1.71.3</sub>
 </td></tr></table>
 
-588 files · frontend 264 · tooling 129 · shared 79 · backend 47 · tests 21 · docs 16 · infrastructure 14 · database 8 · api 8 · other 2
+630 files · frontend 289 · tooling 140 · shared 80 · backend 47 · tests 25 · docs 18 · infrastructure 14 · database 8 · api 8 · other 1
 
 <details>
-<summary><strong>How the 89.7% is made up</strong></summary>
+<summary><strong>How the 91.2% is made up</strong></summary>
 
 | Element | Reading | Score | Weight | 0% at |
 | --- | --- | --- | --- | --- |
-| **Standard baseline checks** | | **88.4%** | **60** | |
-| Files over the line limit | 18 in 297 files | 87.9% | 10 | 50% of files |
-| Worst file, in limits over | 2.21 | 75.4% | 5 | 9 |
-| Functions over the line limit | 7 in 291 functions | 90.4% | 8 | 25% of functions |
-| Else blocks | 3 in 418 branches | 98.6% | 5 | 50% of branches |
-| Duplication % | 0.28 | 98.6% | 8 | 20 |
-| Explanatory comment lines | 88 in 14.9 thousand lines | 88.2% | 4 | 50 per thousand lines |
-| Inline magic values | 62 in 14.9 thousand lines | 79.2% | 4 | 20 per thousand lines |
-| Orphan components and functions | 11 in 421 components and functions | 73.9% | 4 | 10% of components and functions |
-| Long member chain lines | 52 in 14.9 thousand lines | 88.4% | 4 | 30 per thousand lines |
-| Deeply indented lines | 83 in 14.9 thousand lines | 81.4% | 4 | 30 per thousand lines |
+| **Standard baseline checks** | | **90.6%** | **60** | |
+| Files over the line limit | 9 in 323 files | 94.4% | 10 | 50% of files |
+| Worst file, in limits over | 2.16 | 76.0% | 5 | 9 |
+| Functions over the line limit | 6 in 291 functions | 91.8% | 8 | 25% of functions |
+| Else blocks | 3 in 417 branches | 98.6% | 5 | 50% of branches |
+| Duplication % | 0.27 | 98.7% | 8 | 20 |
+| Explanatory comment lines | 76 in 15.07 thousand lines | 89.9% | 4 | 50 per thousand lines |
+| Inline magic values | 62 in 15.07 thousand lines | 79.4% | 4 | 20 per thousand lines |
+| Orphan components and functions | 11 in 446 components and functions | 75.3% | 4 | 10% of components and functions |
+| Long member chain lines | 48 in 15.07 thousand lines | 89.4% | 4 | 30 per thousand lines |
+| Deeply indented lines | 49 in 15.07 thousand lines | 89.2% | 4 | 30 per thousand lines |
 | Overlong function names | 0 in 291 functions | 100.0% | 4 | 10% of functions |
 | **Design pattern file count** | | **100.0%** | **10** | |
 | Files the patterns predict but are missing | 0 in 20 predicted files | 100.0% | 10 | 50% of predicted files |
 | Entities outside their expected file count | not measured | not measured | — | 50% of entities |
-| **Prose** | | **88.4%** | **20** | |
-| Conditions with calls tangled inside calls | 10 in 418 branches | 90.4% | 8 | 25% of branches |
-| Conditions compared to a raw literal | 27 in 418 branches | 74.2% | 6 | 25% of branches |
+| **Prose** | | **88.7%** | **20** | |
+| Conditions with calls tangled inside calls | 10 in 417 branches | 90.4% | 8 | 25% of branches |
+| Conditions compared to a raw literal | 26 in 417 branches | 75.1% | 6 | 25% of branches |
 | Accessor names that want to be a property | 0 in 291 functions | 100.0% | 6 | 10% of functions |
 | **Widget adoption** | | **not measured** | **0** | |
 | Markup written by hand where a widget should be | not measured | not measured | — | 50% of widget slots |
 | **Input validation** | | **not measured** | **0** | |
 | Doors that write without checking their input against the columns | not measured | not measured | — | 50% of write doors |
+| **Connector coverage** | | **not measured** | **0** | |
+| Commands the site offers that the connector does not | not measured | not measured | — | 50% of site commands |
+| Commands the connector offers that the site does not | not measured | not measured | — | 50% of connector commands |
+| **Story** | | **not measured** | **0** | |
+| Places the code does not read as its story | not measured | not measured | — | 5 per thousand lines read |
 
 Each element scores 100% with no offenders and falls in a straight line to 0% when its offenders, measured against the size of the codebase, reach the figure in the last column. The score is the weighted average of the elements that could be measured; an element that could not be measured lends its weight to the rest. Weights and zero points are set in `tools/refactor/rules.json` under `score.elements`. The offenders behind every reading are in `tools/refactor/audit-output/audit.json` once the audit has run there; git ignores it.
 
 </details>
 
 <details>
-<summary><strong>The repository by area: 588 files</strong></summary>
+<summary><strong>The repository by area: 630 files</strong></summary>
 
 | Area | Files | Of which audited source | Source lines |
 | --- | --- | --- | --- |
-| frontend | 264 | 162 | 8,032 |
-| tooling | 129 | 0 | 0 |
-| shared | 79 | 79 | 3,676 |
+| frontend | 289 | 187 | 8,177 |
+| tooling | 140 | 0 | 0 |
+| shared | 80 | 80 | 3,701 |
 | backend | 47 | 47 | 2,929 |
-| tests | 21 | 0 | 0 |
-| docs | 16 | 0 | 0 |
+| tests | 25 | 0 | 0 |
+| docs | 18 | 0 | 0 |
 | infrastructure | 14 | 0 | 0 |
 | database | 8 | 0 | 0 |
 | api | 8 | 8 | 264 |
-| other | 2 | 1 | 4 |
-| **whole repository** | **588** | **297** | **14,905** |
+| other | 1 | 1 | 4 |
+| **whole repository** | **630** | **323** | **15,075** |
 
 </details>
 
 <details>
-<summary><strong>The refactoring plan: 28 steps, in order</strong></summary>
-
-**Pass 2 — Component breakout**
-
-1. Break `src/routes/admin/+layout.svelte` (212 lines) into components. Component-sized blocks: lines 31–63 (33 lines, taking isActive).
-2. Break `src/routes/+layout.svelte` (202 lines) into components. Component-sized blocks: lines 55–93 (39 lines); lines 101–113 (13 lines); lines 129–190 (62 lines).
-3. Break `src/lib/components/admin/ImagePicker.svelte` (195 lines) into components. Component-sized blocks: lines 31–91 (61 lines, taking pick).
-4. Break `src/routes/admin/login/+page.svelte` (179 lines) into components. Component-sized blocks: lines 13–66 (54 lines).
-5. Break `src/lib/components/brochure/PageProjectDetail.svelte` (155 lines) into components. Component-sized blocks: lines 15–57 (43 lines).
-6. Break `src/lib/components/brochure/PageBackCover.svelte` (140 lines) into components. Component-sized blocks: lines 6–47 (42 lines).
-7. Break `src/lib/components/brochure/PageTeam.svelte` (127 lines) into components. Component-sized blocks: lines 14–44 (31 lines).
-8. Break `src/routes/about/+page.svelte` (122 lines) into components. Component-sized blocks: lines 31–54 (24 lines); lines 57–81 (25 lines); lines 84–97 (14 lines); lines 100–116 (17 lines).
-9. Break `src/routes/fire-flood-restoration/+page.svelte` (112 lines) into components. Component-sized blocks: lines 35–62 (28 lines); lines 65–86 (22 lines); lines 89–106 (18 lines).
+<summary><strong>The refactoring plan: 19 steps, in order</strong></summary>
 
 **Pass 3 — Utility function identification**
 
-10. Remove the 11 components and functions nothing calls. Listed in audit.json under details.orphans and details.inventory.offenders.orphans; confirm each has no caller before it goes.
+1. Remove the 11 components and functions nothing calls. Listed in audit.json under details.orphans and details.inventory.offenders.orphans; confirm each has no caller before it goes.
 
-… and 18 more steps. The whole plan, with the measured detail, is in [`tools/refactor/refactor-plan.md`](tools/refactor/refactor-plan.md).
+**Pass 4 — Design pattern identification**
+
+2. Divide `src/lib/server/brochures.js` (316 lines) into the units its pattern names. 19 functions; the longest is 20 lines.
+3. Divide `src/lib/brochure/templates.js` (282 lines) into the units its pattern names. 1 functions; the longest is 3 lines.
+4. Divide `src/lib/site.js` (274 lines) into the units its pattern names. 0 functions; the longest is 0 lines.
+5. Divide `src/lib/server/db.js` (230 lines) into the units its pattern names. 16 functions; the longest is 19 lines.
+6. Divide `src/lib/brochure/defaults.js` (186 lines) into the units its pattern names. 1 functions; the longest is 168 lines.
+7. Divide `src/lib/motion.js` (168 lines) into the units its pattern names. 8 functions; the longest is 26 lines.
+8. Divide `src/lib/server/auth.js` (154 lines) into the units its pattern names. 13 functions; the longest is 13 lines.
+9. Divide `src/lib/server/email.js` (121 lines) into the units its pattern names. 4 functions; the longest is 83 lines.
+10. Divide `src/lib/server/login-attempts.js` (113 lines) into the units its pattern names. 4 functions; the longest is 25 lines.
+
+… and 9 more steps. The whole plan, with the measured detail, is in [`tools/refactor/refactor-plan.md`](tools/refactor/refactor-plan.md).
 
 </details>
 

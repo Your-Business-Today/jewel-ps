@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T00:26:37+00:00",
+  "generatedAt": "2026-12-18T09:47:32+00:00",
   "kitVersion": "1.71.3",
   "score": {
-    "overall": 89.9,
+    "overall": 91.2,
     "groups": [
       {
         "group": "Standard baseline checks",
-        "score": 88.7,
+        "score": 90.6,
         "weight": 60
       },
       {
@@ -49,9 +49,9 @@
         "zeroAt": 0.5,
         "unit": "files",
         "isMeasured": true,
-        "offenders": 18,
-        "measuredAgainst": 296,
-        "score": 87.8
+        "offenders": 9,
+        "measuredAgainst": 323,
+        "score": 94.4
       },
       {
         "key": "worstFile",
@@ -61,9 +61,9 @@
         "zeroAt": 9,
         "unit": "",
         "isMeasured": true,
-        "offenders": 2.21,
+        "offenders": 2.16,
         "measuredAgainst": 1,
-        "score": 75.4
+        "score": 76.0
       },
       {
         "key": "functionsOverLimit",
@@ -74,8 +74,8 @@
         "unit": "functions",
         "isMeasured": true,
         "offenders": 6,
-        "measuredAgainst": 290,
-        "score": 91.7
+        "measuredAgainst": 291,
+        "score": 91.8
       },
       {
         "key": "elseBlocks",
@@ -86,7 +86,7 @@
         "unit": "branches",
         "isMeasured": true,
         "offenders": 3,
-        "measuredAgainst": 416,
+        "measuredAgainst": 417,
         "score": 98.6
       },
       {
@@ -97,9 +97,9 @@
         "zeroAt": 20,
         "unit": "",
         "isMeasured": true,
-        "offenders": 0.28,
+        "offenders": 0.27,
         "measuredAgainst": 1,
-        "score": 98.6
+        "score": 98.7
       },
       {
         "key": "comments",
@@ -109,9 +109,9 @@
         "zeroAt": 50,
         "unit": "thousand lines",
         "isMeasured": true,
-        "offenders": 84,
-        "measuredAgainst": 14.86,
-        "score": 88.7
+        "offenders": 76,
+        "measuredAgainst": 15.07,
+        "score": 89.9
       },
       {
         "key": "magicValues",
@@ -122,8 +122,8 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 62,
-        "measuredAgainst": 14.86,
-        "score": 79.1
+        "measuredAgainst": 15.07,
+        "score": 79.4
       },
       {
         "key": "orphans",
@@ -134,8 +134,8 @@
         "unit": "components and functions",
         "isMeasured": true,
         "offenders": 11,
-        "measuredAgainst": 420,
-        "score": 73.8
+        "measuredAgainst": 446,
+        "score": 75.3
       },
       {
         "key": "memberChains",
@@ -146,8 +146,8 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 48,
-        "measuredAgainst": 14.86,
-        "score": 89.2
+        "measuredAgainst": 15.07,
+        "score": 89.4
       },
       {
         "key": "deepIndentation",
@@ -157,9 +157,9 @@
         "zeroAt": 30,
         "unit": "thousand lines",
         "isMeasured": true,
-        "offenders": 83,
-        "measuredAgainst": 14.86,
-        "score": 81.4
+        "offenders": 49,
+        "measuredAgainst": 15.07,
+        "score": 89.2
       },
       {
         "key": "functionNames",
@@ -170,7 +170,7 @@
         "unit": "functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 290,
+        "measuredAgainst": 291,
         "score": 100.0
       },
       {
@@ -205,7 +205,7 @@
         "unit": "branches",
         "isMeasured": true,
         "offenders": 10,
-        "measuredAgainst": 416,
+        "measuredAgainst": 417,
         "score": 90.4
       },
       {
@@ -217,8 +217,8 @@
         "unit": "branches",
         "isMeasured": true,
         "offenders": 26,
-        "measuredAgainst": 416,
-        "score": 75.0
+        "measuredAgainst": 417,
+        "score": 75.1
       },
       {
         "key": "gluedAccessors",
@@ -229,7 +229,7 @@
         "unit": "functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 290,
+        "measuredAgainst": 291,
         "score": 100.0
       },
       {
@@ -292,18 +292,18 @@
   "summaries": {
     "fileLength": {
       "limit": 100,
-      "filesOverLimit": 18,
-      "totalFiles": 296,
-      "totalLines": 14863,
-      "worstFileLines": 321,
-      "worstFileTimesOverLimit": 2.21
+      "filesOverLimit": 9,
+      "totalFiles": 323,
+      "totalLines": 15075,
+      "worstFileLines": 316,
+      "worstFileTimesOverLimit": 2.16
     },
     "functionShape": {
       "limit": 30,
       "functionsOverLimit": 6,
-      "totalFunctions": 290,
+      "totalFunctions": 291,
       "elseBlocks": 3,
-      "ifBlocks": 416,
+      "ifBlocks": 417,
       "measurementIsHeuristic": true
     },
     "functionNames": {
@@ -318,16 +318,16 @@
     "duplication": {
       "clones": 3,
       "duplicatedLines": 52,
-      "totalLines": 18779,
-      "duplicatedPercentage": 0.28
+      "totalLines": 18975,
+      "duplicatedPercentage": 0.27
     },
     "naming": {
       "bannedAbbreviationHits": 145,
       "unprefixedBooleans": 26
     },
     "comments": {
-      "explanatoryCommentLines": 84,
-      "filesWithComments": 23,
+      "explanatoryCommentLines": 76,
+      "filesWithComments": 24,
       "taskMarkers": 0
     },
     "magicValues": {
@@ -337,8 +337,8 @@
     },
     "prose": {
       "longMemberChainLines": 48,
-      "deeplyIndentedLines": 83,
-      "overlongLines": 288,
+      "deeplyIndentedLines": 49,
+      "overlongLines": 289,
       "measurementIsHeuristic": true
     },
     "conditions": {
@@ -348,10 +348,10 @@
     },
     "orphans": {
       "orphanFunctions": 0,
-      "functionsExamined": 290
+      "functionsExamined": 291
     },
     "designPatterns": {
-      "roleFamilies": 13,
+      "roleFamilies": 15,
       "predictedFiles": 20,
       "predictedFilesMissing": 0,
       "entities": 0,
@@ -361,9 +361,9 @@
     },
     "inventory": {
       "pages": 29,
-      "components": 130,
+      "components": 155,
       "orphanComponents": 11,
-      "averagePageLines": 64
+      "averagePageLines": 56
     },
     "siteDefinition": {
       "skipped": "no siteDefinition catalogue in rules.json"
@@ -385,13 +385,13 @@
       "skipped": "no readability reading yet: say \"Run the readability test\" to take one"
     },
     "fileAreas": {
-      "totalFiles": 597,
-      "frontend": 264,
-      "tooling": 136,
-      "shared": 78,
+      "totalFiles": 630,
+      "frontend": 289,
+      "tooling": 140,
+      "shared": 80,
       "backend": 47,
-      "tests": 24,
-      "docs": 17,
+      "tests": 25,
+      "docs": 18,
       "infrastructure": 14,
       "database": 8,
       "api": 8,
@@ -403,17 +403,13 @@
       "name": "fileLength",
       "summary": {
         "limit": 100,
-        "filesOverLimit": 18,
-        "totalFiles": 296,
-        "totalLines": 14863,
-        "worstFileLines": 321,
-        "worstFileTimesOverLimit": 2.21
+        "filesOverLimit": 9,
+        "totalFiles": 323,
+        "totalLines": 15075,
+        "worstFileLines": 316,
+        "worstFileTimesOverLimit": 2.16
       },
       "offenders": [
-        {
-          "file": "src/lib/site.js",
-          "lines": 321
-        },
         {
           "file": "src/lib/server/brochures.js",
           "lines": 316
@@ -423,52 +419,24 @@
           "lines": 282
         },
         {
+          "file": "src/lib/site.js",
+          "lines": 274
+        },
+        {
           "file": "src/lib/server/db.js",
           "lines": 230
-        },
-        {
-          "file": "src/routes/admin/+layout.svelte",
-          "lines": 212
-        },
-        {
-          "file": "src/routes/+layout.svelte",
-          "lines": 202
-        },
-        {
-          "file": "src/lib/components/admin/ImagePicker.svelte",
-          "lines": 195
         },
         {
           "file": "src/lib/brochure/defaults.js",
           "lines": 186
         },
         {
-          "file": "src/routes/admin/login/+page.svelte",
-          "lines": 179
-        },
-        {
           "file": "src/lib/motion.js",
           "lines": 168
         },
         {
-          "file": "src/lib/components/brochure/PageProjectDetail.svelte",
-          "lines": 155
-        },
-        {
           "file": "src/lib/server/auth.js",
           "lines": 154
-        },
-        {
-          "file": "src/lib/components/brochure/PageBackCover.svelte",
-          "lines": 140
-        },
-        {
-          "file": "src/lib/components/brochure/PageTeam.svelte",
-          "lines": 127
-        },
-        {
-          "file": "src/routes/about/+page.svelte",
-          "lines": 122
         },
         {
           "file": "src/lib/server/email.js",
@@ -477,10 +445,6 @@
         {
           "file": "src/lib/server/login-attempts.js",
           "lines": 113
-        },
-        {
-          "file": "src/routes/fire-flood-restoration/+page.svelte",
-          "lines": 112
         }
       ]
     },
@@ -489,9 +453,9 @@
       "summary": {
         "limit": 30,
         "functionsOverLimit": 6,
-        "totalFunctions": 290,
+        "totalFunctions": 291,
         "elseBlocks": 3,
-        "ifBlocks": 416,
+        "ifBlocks": 417,
         "measurementIsHeuristic": true
       },
       "offenders": [
@@ -851,6 +815,11 @@
             "name": "configured"
           },
           {
+            "file": "src/lib/components/admin/login/LoginForm.svelte",
+            "line": 4,
+            "name": "submitting"
+          },
+          {
             "file": "src/lib/components/admin/page-editor/PageFieldsForm.svelte",
             "line": 6,
             "name": "dirty"
@@ -872,7 +841,7 @@
           },
           {
             "file": "src/routes/+layout.svelte",
-            "line": 12,
+            "line": 14,
             "name": "menuOpen"
           },
           {
@@ -884,11 +853,6 @@
             "file": "src/routes/admin/brochure/[id]/page/[pageId]/+page.svelte",
             "line": 19,
             "name": "pickerOpen"
-          },
-          {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 6,
-            "name": "submitting"
           }
         ]
       }
@@ -896,8 +860,8 @@
     "comments": {
       "name": "comments",
       "summary": {
-        "explanatoryCommentLines": 84,
-        "filesWithComments": 23,
+        "explanatoryCommentLines": 76,
+        "filesWithComments": 24,
         "taskMarkers": 0
       },
       "offenders": []
@@ -911,10 +875,6 @@
       },
       "offenders": {
         "hexColours": [
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 145
-          },
           {
             "file": "src/lib/components/admin/brochure-editor/BrochureHead.svelte",
             "line": 62
@@ -972,6 +932,42 @@
             "line": 41
           },
           {
+            "file": "src/lib/components/admin/login/LoginNotices.svelte",
+            "line": 23
+          },
+          {
+            "file": "src/lib/components/admin/login/LoginNotices.svelte",
+            "line": 24
+          },
+          {
+            "file": "src/lib/components/admin/login/LoginNotices.svelte",
+            "line": 25
+          },
+          {
+            "file": "src/lib/components/admin/login/LoginNotices.svelte",
+            "line": 33
+          },
+          {
+            "file": "src/lib/components/admin/login/LoginNotices.svelte",
+            "line": 34
+          },
+          {
+            "file": "src/lib/components/admin/nav/AdminLinks.svelte",
+            "line": 51
+          },
+          {
+            "file": "src/lib/components/admin/nav/AdminLinks.svelte",
+            "line": 76
+          },
+          {
+            "file": "src/lib/components/admin/nav/AdminNav.svelte",
+            "line": 19
+          },
+          {
+            "file": "src/lib/components/admin/nav/AdminSessionLinks.svelte",
+            "line": 16
+          },
+          {
             "file": "src/lib/components/admin/page-editor/DeletePageForm.svelte",
             "line": 16
           },
@@ -1012,6 +1008,10 @@
             "line": 24
           },
           {
+            "file": "src/lib/components/admin/picker/PickerNotices.svelte",
+            "line": 18
+          },
+          {
             "file": "src/lib/components/admin/rtw/RtwSubmissionRow.svelte",
             "line": 53
           },
@@ -1021,31 +1021,31 @@
           },
           {
             "file": "src/lib/components/brochure/PageBackCover.svelte",
-            "line": 92
-          },
-          {
-            "file": "src/lib/components/brochure/PageBackCover.svelte",
-            "line": 112
-          },
-          {
-            "file": "src/lib/components/brochure/PageBackCover.svelte",
-            "line": 122
-          },
-          {
-            "file": "src/lib/components/brochure/PageBackCover.svelte",
-            "line": 137
+            "line": 70
           },
           {
             "file": "src/lib/components/brochure/PageCover.svelte",
             "line": 66
           },
           {
-            "file": "src/lib/components/brochure/PageProjectDetail.svelte",
-            "line": 148
+            "file": "src/lib/components/brochure/back-cover/BackCoverContact.svelte",
+            "line": 41
           },
           {
-            "file": "src/lib/components/brochure/PageProjectDetail.svelte",
-            "line": 149
+            "file": "src/lib/components/brochure/back-cover/BackCoverFoot.svelte",
+            "line": 24
+          },
+          {
+            "file": "src/lib/components/brochure/back-cover/BackCoverFoot.svelte",
+            "line": 39
+          },
+          {
+            "file": "src/lib/components/brochure/project-detail/ProjectStats.svelte",
+            "line": 26
+          },
+          {
+            "file": "src/lib/components/brochure/project-detail/ProjectStats.svelte",
+            "line": 27
           },
           {
             "file": "src/lib/components/home/HomeProcess.svelte",
@@ -1058,22 +1058,6 @@
           {
             "file": "src/lib/components/home/HomeProcess.svelte",
             "line": 70
-          },
-          {
-            "file": "src/routes/admin/+layout.svelte",
-            "line": 67
-          },
-          {
-            "file": "src/routes/admin/+layout.svelte",
-            "line": 128
-          },
-          {
-            "file": "src/routes/admin/+layout.svelte",
-            "line": 153
-          },
-          {
-            "file": "src/routes/admin/+layout.svelte",
-            "line": 168
           },
           {
             "file": "src/routes/admin/brochure/+page.svelte",
@@ -1090,26 +1074,6 @@
           {
             "file": "src/routes/admin/brochure/[id]/+page.svelte",
             "line": 56
-          },
-          {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 83
-          },
-          {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 139
-          },
-          {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 140
-          },
-          {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 141
-          },
-          {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 149
           }
         ],
         "inlineStyles": [
@@ -1122,12 +1086,12 @@
             "line": 50
           },
           {
-            "file": "src/lib/components/rtw/CheckRecord.svelte",
-            "line": 6
+            "file": "src/lib/components/layout/MobileMenu.svelte",
+            "line": 21
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 107
+            "file": "src/lib/components/rtw/CheckRecord.svelte",
+            "line": 6
           },
           {
             "file": "src/routes/brochure/+page.svelte",
@@ -1141,8 +1105,8 @@
       "name": "prose",
       "summary": {
         "longMemberChainLines": 48,
-        "deeplyIndentedLines": 83,
-        "overlongLines": 288,
+        "deeplyIndentedLines": 49,
+        "overlongLines": 289,
         "measurementIsHeuristic": true
       },
       "offenders": {
@@ -1209,11 +1173,15 @@
           },
           {
             "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 77
+            "line": 57
           },
           {
             "file": "src/lib/components/admin/PhotoUploadButton.svelte",
             "line": 30
+          },
+          {
+            "file": "src/lib/components/admin/nav/AdminLinks.svelte",
+            "line": 20
           },
           {
             "file": "src/lib/components/admin/page-editor/GroupItem.svelte",
@@ -1228,12 +1196,20 @@
             "line": 33
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 18
+            "file": "src/lib/components/layout/HeaderNav.svelte",
+            "line": 9
+          },
+          {
+            "file": "src/lib/components/layout/MobileMenu.svelte",
+            "line": 17
+          },
+          {
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 47
           },
           {
             "file": "src/routes/+layout.svelte",
-            "line": 22
+            "line": 20
           },
           {
             "file": "src/routes/+layout.svelte",
@@ -1241,31 +1217,19 @@
           },
           {
             "file": "src/routes/+layout.svelte",
-            "line": 27
+            "line": 26
           },
           {
             "file": "src/routes/+layout.svelte",
-            "line": 33
+            "line": 29
           },
           {
             "file": "src/routes/+layout.svelte",
-            "line": 63
-          },
-          {
-            "file": "src/routes/+layout.svelte",
-            "line": 103
-          },
-          {
-            "file": "src/routes/+layout.svelte",
-            "line": 170
+            "line": 35
           },
           {
             "file": "src/routes/admin/+layout.svelte",
-            "line": 7
-          },
-          {
-            "file": "src/routes/admin/+layout.svelte",
-            "line": 23
+            "line": 8
           },
           {
             "file": "src/routes/admin/+page.svelte",
@@ -1359,75 +1323,7 @@
           },
           {
             "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 44
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 45
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 46
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 47
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 48
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 68
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 69
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 70
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 71
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 72
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 78
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 79
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 80
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 81
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 82
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 83
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 84
-          },
-          {
-            "file": "src/lib/components/admin/ImagePicker.svelte",
-            "line": 85
+            "line": 58
           },
           {
             "file": "src/lib/components/admin/media/MediaUploads.svelte",
@@ -1462,10 +1358,6 @@
             "line": 39
           },
           {
-            "file": "src/lib/components/brochure/PageProjectDetail.svelte",
-            "line": 37
-          },
-          {
             "file": "src/lib/components/home/HomeIntro.svelte",
             "line": 33
           },
@@ -1498,48 +1390,116 @@
             "line": 25
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 148
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 25
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 149
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 26
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 150
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 27
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 156
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 33
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 157
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 34
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 158
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 35
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 159
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 36
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 160
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 37
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 161
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 38
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 167
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 44
           },
           {
-            "file": "src/routes/+layout.svelte",
-            "line": 168
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 45
+          },
+          {
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 46
+          },
+          {
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 47
+          },
+          {
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 48
+          },
+          {
+            "file": "src/lib/components/layout/SiteFooter.svelte",
+            "line": 49
+          },
+          {
+            "file": "src/routes/maintenance/+page.svelte",
+            "line": 60
+          },
+          {
+            "file": "src/routes/maintenance/+page.svelte",
+            "line": 61
+          },
+          {
+            "file": "src/routes/maintenance/+page.svelte",
+            "line": 62
+          },
+          {
+            "file": "src/routes/maintenance/+page.svelte",
+            "line": 63
+          },
+          {
+            "file": "src/routes/maintenance/+page.svelte",
+            "line": 64
+          },
+          {
+            "file": "src/routes/maintenance/+page.svelte",
+            "line": 65
+          },
+          {
+            "file": "src/routes/refurbishment/+page.svelte",
+            "line": 58
+          },
+          {
+            "file": "src/routes/refurbishment/+page.svelte",
+            "line": 59
+          },
+          {
+            "file": "src/routes/refurbishment/+page.svelte",
+            "line": 60
+          },
+          {
+            "file": "src/routes/refurbishment/+page.svelte",
+            "line": 61
+          },
+          {
+            "file": "src/routes/refurbishment/+page.svelte",
+            "line": 64
+          },
+          {
+            "file": "src/routes/refurbishment/+page.svelte",
+            "line": 65
+          },
+          {
+            "file": "src/routes/refurbishment/+page.svelte",
+            "line": 66
           }
         ],
         "overlongLines": [
@@ -1697,11 +1657,11 @@
           },
           {
             "file": "src/lib/content/service-lines.js",
-            "line": 11
+            "line": 29
           },
           {
             "file": "src/lib/content/service-lines.js",
-            "line": 29
+            "line": 41
           },
           {
             "file": "src/lib/data/legal/business-terms.js",
@@ -1792,8 +1752,8 @@
             "line": 29
           },
           {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 41
+            "file": "src/lib/components/admin/login/LoginForm.svelte",
+            "line": 12
           }
         ],
         "literalComparisons": [
@@ -1858,6 +1818,14 @@
             "line": 8
           },
           {
+            "file": "src/lib/components/admin/login/LoginForm.svelte",
+            "line": 12
+          },
+          {
+            "file": "src/lib/components/admin/nav/AdminLinks.svelte",
+            "line": 29
+          },
+          {
             "file": "src/lib/components/admin/page-editor/GroupItem.svelte",
             "line": 22
           },
@@ -1890,16 +1858,8 @@
             "line": 45
           },
           {
-            "file": "src/routes/admin/+layout.svelte",
-            "line": 44
-          },
-          {
             "file": "src/routes/admin/enquiries/+page.svelte",
             "line": 37
-          },
-          {
-            "file": "src/routes/admin/login/+page.svelte",
-            "line": 41
           }
         ]
       }
@@ -1908,14 +1868,14 @@
       "name": "orphans",
       "summary": {
         "orphanFunctions": 0,
-        "functionsExamined": 290
+        "functionsExamined": 291
       },
       "offenders": []
     },
     "designPatterns": {
       "name": "designPatterns",
       "summary": {
-        "roleFamilies": 13,
+        "roleFamilies": 15,
         "predictedFiles": 20,
         "predictedFilesMissing": 0,
         "entities": 0,
@@ -1929,14 +1889,16 @@
           "+page.svelte": 29,
           "+server.js": 8,
           "actions": 4,
+          "button": 4,
           "card": 6,
           "field": 6,
-          "form": 10,
-          "head": 4,
-          "intro": 4,
+          "form": 11,
+          "head": 5,
+          "intro": 5,
           "limits": 4,
           "notice": 4,
           "row": 5,
+          "section": 4,
           "store": 4
         },
         "patterns": [
@@ -1954,33 +1916,12 @@
       "name": "inventory",
       "summary": {
         "pages": 29,
-        "components": 130,
+        "components": 155,
         "orphanComponents": 11,
-        "averagePageLines": 64
+        "averagePageLines": 56
       },
       "offenders": {
         "pages": [
-          {
-            "page": "src/routes/admin/login/+page.svelte",
-            "lines": 179,
-            "widgets": [
-              "form"
-            ]
-          },
-          {
-            "page": "src/routes/about/+page.svelte",
-            "lines": 122,
-            "widgets": [
-              "list"
-            ]
-          },
-          {
-            "page": "src/routes/fire-flood-restoration/+page.svelte",
-            "lines": 112,
-            "widgets": [
-              "list"
-            ]
-          },
           {
             "page": "src/routes/admin/brochure/[id]/page/[pageId]/+page.svelte",
             "lines": 99,
@@ -2013,6 +1954,11 @@
             ]
           },
           {
+            "page": "src/routes/admin/login/+page.svelte",
+            "lines": 80,
+            "widgets": []
+          },
+          {
             "page": "src/routes/admin/reviews/+page.svelte",
             "lines": 65,
             "widgets": []
@@ -2040,6 +1986,11 @@
             "widgets": [
               "list"
             ]
+          },
+          {
+            "page": "src/routes/fire-flood-restoration/+page.svelte",
+            "lines": 58,
+            "widgets": []
           },
           {
             "page": "src/routes/admin/brochure/[id]/+page.svelte",
@@ -2108,6 +2059,11 @@
             "widgets": []
           },
           {
+            "page": "src/routes/about/+page.svelte",
+            "lines": 38,
+            "widgets": []
+          },
+          {
             "page": "src/routes/admin/+page.svelte",
             "lines": 38,
             "widgets": []
@@ -2159,6 +2115,10 @@
             "reusedBy": 7
           },
           {
+            "component": "src/lib/components/SectionIntro.svelte",
+            "reusedBy": 6
+          },
+          {
             "component": "src/lib/components/brochure/BImg.svelte",
             "reusedBy": 6
           },
@@ -2167,20 +2127,16 @@
             "reusedBy": 5
           },
           {
-            "component": "src/lib/components/SectionIntro.svelte",
+            "component": "src/lib/components/NumberedList.svelte",
+            "reusedBy": 5
+          },
+          {
+            "component": "src/lib/components/StepCards.svelte",
             "reusedBy": 5
           },
           {
             "component": "src/lib/components/brochure/BrochureDoc.svelte",
             "reusedBy": 5
-          },
-          {
-            "component": "src/lib/components/NumberedList.svelte",
-            "reusedBy": 4
-          },
-          {
-            "component": "src/lib/components/StepCards.svelte",
-            "reusedBy": 4
           },
           {
             "component": "src/lib/components/admin/ImagePicker.svelte",
@@ -2255,7 +2211,23 @@
             "reusedBy": 1
           },
           {
+            "component": "src/lib/components/about/LeadershipQuote.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/about/MissionSection.svelte",
+            "reusedBy": 1
+          },
+          {
             "component": "src/lib/components/about/ServiceLines.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/about/StorySection.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/about/ValuesSection.svelte",
             "reusedBy": 1
           },
           {
@@ -2359,6 +2331,14 @@
             "reusedBy": 1
           },
           {
+            "component": "src/lib/components/admin/login/LoginForm.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/login/LoginNotices.svelte",
+            "reusedBy": 1
+          },
+          {
             "component": "src/lib/components/admin/media/CopyUrlButton.svelte",
             "reusedBy": 1
           },
@@ -2368,6 +2348,22 @@
           },
           {
             "component": "src/lib/components/admin/media/MediaUploads.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/nav/AdminBrand.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/nav/AdminLinks.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/nav/AdminNav.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/nav/AdminSessionLinks.svelte",
             "reusedBy": 1
           },
           {
@@ -2416,6 +2412,18 @@
           },
           {
             "component": "src/lib/components/admin/photos/PhotoSlotCard.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/picker/PickerHead.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/picker/PickerImageGrid.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/admin/picker/PickerNotices.svelte",
             "reusedBy": 1
           },
           {
@@ -2468,6 +2476,26 @@
           },
           {
             "component": "src/lib/components/analytics/GoogleAnalytics.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/brochure/back-cover/BackCoverContact.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/brochure/back-cover/BackCoverFoot.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/brochure/project-detail/ProjectFeatures.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/brochure/project-detail/ProjectStats.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/brochure/team/TeamAccreditations.svelte",
             "reusedBy": 1
           },
           {
@@ -2559,6 +2587,30 @@
             "reusedBy": 1
           },
           {
+            "component": "src/lib/components/layout/HeaderNav.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/layout/MenuButton.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/layout/MobileCallBar.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/layout/MobileMenu.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/layout/SiteFooter.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/layout/SiteHeader.svelte",
+            "reusedBy": 1
+          },
+          {
             "component": "src/lib/components/legal/CancellationForm.svelte",
             "reusedBy": 1
           },
@@ -2568,6 +2620,10 @@
           },
           {
             "component": "src/lib/components/projects/ProjectCard.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/restoration/RestorationIntro.svelte",
             "reusedBy": 1
           },
           {
@@ -2701,13 +2757,13 @@
     "fileAreas": {
       "name": "fileAreas",
       "summary": {
-        "totalFiles": 597,
-        "frontend": 264,
-        "tooling": 136,
-        "shared": 78,
+        "totalFiles": 630,
+        "frontend": 289,
+        "tooling": 140,
+        "shared": 80,
         "backend": 47,
-        "tests": 24,
-        "docs": 17,
+        "tests": 25,
+        "docs": 18,
         "infrastructure": 14,
         "database": 8,
         "api": 8,
@@ -2716,21 +2772,21 @@
       "offenders": [
         {
           "area": "frontend",
-          "files": 264,
-          "sourceFiles": 162,
-          "sourceLines": 8030
+          "files": 289,
+          "sourceFiles": 187,
+          "sourceLines": 8177
         },
         {
           "area": "tooling",
-          "files": 136,
+          "files": 140,
           "sourceFiles": 0,
           "sourceLines": 0
         },
         {
           "area": "shared",
-          "files": 78,
-          "sourceFiles": 78,
-          "sourceLines": 3636
+          "files": 80,
+          "sourceFiles": 80,
+          "sourceLines": 3701
         },
         {
           "area": "backend",
@@ -2740,13 +2796,13 @@
         },
         {
           "area": "tests",
-          "files": 24,
+          "files": 25,
           "sourceFiles": 0,
           "sourceLines": 0
         },
         {
           "area": "docs",
-          "files": 17,
+          "files": 18,
           "sourceFiles": 0,
           "sourceLines": 0
         },
@@ -2802,8 +2858,8 @@
       "summary": {
         "clones": 3,
         "duplicatedLines": 52,
-        "totalLines": 18779,
-        "duplicatedPercentage": 0.28
+        "totalLines": 18975,
+        "duplicatedPercentage": 0.27
       },
       "offenders": [
         {
