@@ -45,6 +45,8 @@ export const nav = [
 	{ label: 'About', href: '/about' },
 	{ label: 'Refurbishment', href: '/refurbishment' },
 	{ label: 'Maintenance', href: '/maintenance' },
+	{ label: 'Cleaning', href: '/cleaning' },
+	{ label: 'Handyman', href: '/handyman' },
 	{ label: 'Fire & Flood', href: '/fire-flood-restoration' },
 	{ label: 'BSR', href: '/building-safety' },
 	{ label: 'Contact', href: '/contact' }
@@ -53,6 +55,8 @@ export const nav = [
 export const footerServices = [
 	{ label: 'Refurbishment', href: '/refurbishment' },
 	{ label: 'Maintenance', href: '/maintenance' },
+	{ label: 'Cleaning', href: '/cleaning' },
+	{ label: 'Handyman', href: '/handyman' },
 	{ label: 'Fire & Flood Restoration', href: '/fire-flood-restoration' },
 	{ label: 'Building Safety (BSR)', href: '/building-safety' },
 	{ label: '24hr Emergency Callout', href: '/emergency' },
@@ -267,6 +271,7 @@ export const enquiryTypes = [
 	'Refurbishment',
 	'Planned or reactive maintenance',
 	'Commercial cleaning',
+	'Handyman',
 	'Fire or flood restoration',
 	emergencyCalloutService,
 	'Managing agent / portfolio support',

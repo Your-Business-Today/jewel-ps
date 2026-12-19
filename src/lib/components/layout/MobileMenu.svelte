@@ -9,15 +9,15 @@
 <!-- A sibling of the header so it is truly viewport-fixed -->
 <div
 	id="mobile-menu"
-	class="fixed inset-0 z-[60] flex flex-col bg-night transition-opacity duration-300 lg:hidden {menuOpen ? 'visible opacity-100' : 'invisible opacity-0'}"
+	class="fixed inset-0 z-[60] flex flex-col bg-night transition-opacity duration-300 xl:hidden {menuOpen ? 'visible opacity-100' : 'invisible opacity-0'}"
 	aria-hidden={!menuOpen}
 >
-	<nav class="container-site flex flex-1 flex-col justify-center" aria-label="Mobile">
+	<nav class="container-site flex flex-1 flex-col justify-center overflow-y-auto pt-24" aria-label="Mobile">
 		{#each nav as item, i}
 			{@const active = isCurrentSection(item.href, $page.url.pathname)}
 			<a
 				href={item.href}
-				class="border-b border-white/10 py-4 font-display text-[2rem] font-semibold leading-none transition-all duration-500 {active ? 'text-gold' : 'text-white'} {menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'}"
+				class="border-b border-white/10 py-3.5 font-display text-[1.75rem] font-semibold leading-none transition-all duration-500 {active ? 'text-gold' : 'text-white'} {menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'}"
 				style="transition-delay: {menuOpen ? 60 + i * 40 : 0}ms"
 				tabindex={menuOpen ? 0 : -1}
 			>
