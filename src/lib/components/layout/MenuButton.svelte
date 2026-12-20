@@ -3,7 +3,7 @@
 </script>
 
 <button
-	class="relative z-[70] -mr-2 flex h-11 w-11 items-center justify-center text-white lg:hidden"
+	class="relative z-[70] -mr-2 flex h-11 w-11 items-center justify-center text-white xl:hidden"
 	onclick={ontoggle}
 	aria-label={menuOpen ? 'Close menu' : 'Open menu'}
 	aria-expanded={menuOpen}

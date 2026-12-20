@@ -147,6 +147,9 @@ p {
   .card {
     @apply rounded-3xl border border-white/[0.06] bg-night-2/80 backdrop-blur-sm;
   }
+  .card-pearl {
+    @apply rounded-3xl border border-gold/20 bg-white;
+  }
   .gold-rule {
     @apply h-px w-full bg-gradient-to-r from-transparent via-gold/60 to-transparent;
   }

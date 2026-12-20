@@ -16,6 +16,11 @@ export default {
           deep: '#0C4482'
         },
         grey: '#BBBBBB', // PS Grey
+        // Light surfaces for the Jewel Sparkles look on the Cleaning page: the all-gold Sparkles mark sits on white
+        pearl: {
+          DEFAULT: '#FBF8F1',
+          2: '#F3EDE0'
+        },
         // Blue-tinted dark surfaces (derived from PS Blue, not a logo colour)
         night: {
           DEFAULT: '#080C14',
