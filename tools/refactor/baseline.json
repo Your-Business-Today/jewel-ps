@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T09:47:32+00:00",
-  "kitVersion": "1.71.3",
+  "generatedAt": "2026-12-21T01:53:42+00:00",
+  "kitVersion": "1.73.9",
   "score": {
-    "overall": 91.2,
+    "overall": 91.3,
     "groups": [
       {
         "group": "Standard baseline checks",
-        "score": 90.6,
+        "score": 90.7,
         "weight": 60
       },
       {
@@ -50,8 +50,8 @@
         "unit": "files",
         "isMeasured": true,
         "offenders": 9,
-        "measuredAgainst": 323,
-        "score": 94.4
+        "measuredAgainst": 331,
+        "score": 94.6
       },
       {
         "key": "worstFile",
@@ -110,8 +110,8 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 76,
-        "measuredAgainst": 15.07,
-        "score": 89.9
+        "measuredAgainst": 15.35,
+        "score": 90.1
       },
       {
         "key": "magicValues",
@@ -122,8 +122,8 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 62,
-        "measuredAgainst": 15.07,
-        "score": 79.4
+        "measuredAgainst": 15.35,
+        "score": 79.8
       },
       {
         "key": "orphans",
@@ -134,8 +134,8 @@
         "unit": "components and functions",
         "isMeasured": true,
         "offenders": 11,
-        "measuredAgainst": 446,
-        "score": 75.3
+        "measuredAgainst": 450,
+        "score": 75.6
       },
       {
         "key": "memberChains",
@@ -146,8 +146,8 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 48,
-        "measuredAgainst": 15.07,
-        "score": 89.4
+        "measuredAgainst": 15.35,
+        "score": 89.6
       },
       {
         "key": "deepIndentation",
@@ -158,8 +158,8 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 49,
-        "measuredAgainst": 15.07,
-        "score": 89.2
+        "measuredAgainst": 15.35,
+        "score": 89.4
       },
       {
         "key": "functionNames",
@@ -293,8 +293,8 @@
     "fileLength": {
       "limit": 100,
       "filesOverLimit": 9,
-      "totalFiles": 323,
-      "totalLines": 15075,
+      "totalFiles": 331,
+      "totalLines": 15345,
       "worstFileLines": 316,
       "worstFileTimesOverLimit": 2.16
     },
@@ -318,11 +318,11 @@
     "duplication": {
       "clones": 3,
       "duplicatedLines": 52,
-      "totalLines": 18975,
+      "totalLines": 19250,
       "duplicatedPercentage": 0.27
     },
     "naming": {
-      "bannedAbbreviationHits": 145,
+      "bannedAbbreviationHits": 146,
       "unprefixedBooleans": 26
     },
     "comments": {
@@ -338,7 +338,7 @@
     "prose": {
       "longMemberChainLines": 48,
       "deeplyIndentedLines": 49,
-      "overlongLines": 289,
+      "overlongLines": 300,
       "measurementIsHeuristic": true
     },
     "conditions": {
@@ -360,17 +360,17 @@
       "measurementIsHeuristic": true
     },
     "inventory": {
-      "pages": 29,
-      "components": 155,
+      "pages": 31,
+      "components": 159,
       "orphanComponents": 11,
-      "averagePageLines": 56
+      "averagePageLines": 55
     },
     "siteDefinition": {
       "skipped": "no siteDefinition catalogue in rules.json"
     },
     "inputValidation": {
       "schemaTables": 7,
-      "limitedColumns": 0,
+      "limitedColumns": 11,
       "writeDoors": 0,
       "unvalidatedDoors": 0,
       "looserLimits": 0
@@ -385,15 +385,15 @@
       "skipped": "no readability reading yet: say \"Run the readability test\" to take one"
     },
     "fileAreas": {
-      "totalFiles": 630,
-      "frontend": 289,
+      "totalFiles": 675,
+      "frontend": 331,
       "tooling": 140,
-      "shared": 80,
+      "shared": 82,
       "backend": 47,
       "tests": 25,
       "docs": 18,
       "infrastructure": 14,
-      "database": 8,
+      "database": 9,
       "api": 8,
       "other": 1
     }
@@ -404,8 +404,8 @@
       "summary": {
         "limit": 100,
         "filesOverLimit": 9,
-        "totalFiles": 323,
-        "totalLines": 15075,
+        "totalFiles": 331,
+        "totalLines": 15345,
         "worstFileLines": 316,
         "worstFileTimesOverLimit": 2.16
       },
@@ -420,7 +420,7 @@
         },
         {
           "file": "src/lib/site.js",
-          "lines": 274
+          "lines": 279
         },
         {
           "file": "src/lib/server/db.js",
@@ -517,7 +517,7 @@
     "naming": {
       "name": "naming",
       "summary": {
-        "bannedAbbreviationHits": 145,
+        "bannedAbbreviationHits": 146,
         "unprefixedBooleans": 26
       },
       "offenders": {
@@ -1106,7 +1106,7 @@
       "summary": {
         "longMemberChainLines": 48,
         "deeplyIndentedLines": 49,
-        "overlongLines": 289,
+        "overlongLines": 300,
         "measurementIsHeuristic": true
       },
       "offenders": {
@@ -1596,8 +1596,24 @@
             "line": 13
           },
           {
+            "file": "src/lib/content/cleaning.js",
+            "line": 20
+          },
+          {
             "file": "src/lib/content/completed-projects.js",
             "line": 6
+          },
+          {
+            "file": "src/lib/content/handyman.js",
+            "line": 39
+          },
+          {
+            "file": "src/lib/content/handyman.js",
+            "line": 52
+          },
+          {
+            "file": "src/lib/content/handyman.js",
+            "line": 60
           },
           {
             "file": "src/lib/content/insurance-claims.js",
@@ -1686,22 +1702,6 @@
           {
             "file": "src/lib/data/legal/business-terms.js",
             "line": 30
-          },
-          {
-            "file": "src/lib/data/legal/business-terms.js",
-            "line": 31
-          },
-          {
-            "file": "src/lib/data/legal/business-terms.js",
-            "line": 32
-          },
-          {
-            "file": "src/lib/data/legal/business-terms.js",
-            "line": 38
-          },
-          {
-            "file": "src/lib/data/legal/business-terms.js",
-            "line": 39
           }
         ]
       }
@@ -1886,7 +1886,7 @@
       "offenders": {
         "roleFamilies": {
           "+page.server.js": 20,
-          "+page.svelte": 29,
+          "+page.svelte": 31,
           "+server.js": 8,
           "actions": 4,
           "button": 4,
@@ -1894,7 +1894,7 @@
           "field": 6,
           "form": 11,
           "head": 5,
-          "intro": 5,
+          "intro": 6,
           "limits": 4,
           "notice": 4,
           "row": 5,
@@ -1915,10 +1915,10 @@
     "inventory": {
       "name": "inventory",
       "summary": {
-        "pages": 29,
-        "components": 155,
+        "pages": 31,
+        "components": 159,
         "orphanComponents": 11,
-        "averagePageLines": 56
+        "averagePageLines": 55
       },
       "offenders": {
         "pages": [
@@ -1956,6 +1956,11 @@
           {
             "page": "src/routes/admin/login/+page.svelte",
             "lines": 80,
+            "widgets": []
+          },
+          {
+            "page": "src/routes/handyman/+page.svelte",
+            "lines": 69,
             "widgets": []
           },
           {
@@ -2074,6 +2079,11 @@
             "widgets": []
           },
           {
+            "page": "src/routes/cleaning/+page.svelte",
+            "lines": 27,
+            "widgets": []
+          },
+          {
             "page": "src/routes/terms/+page.svelte",
             "lines": 21,
             "widgets": []
@@ -2092,30 +2102,38 @@
         "componentReuse": [
           {
             "component": "src/lib/components/Seo.svelte",
+            "reusedBy": 16
+          },
+          {
+            "component": "src/lib/components/Icon.svelte",
             "reusedBy": 14
           },
           {
             "component": "src/lib/components/Accreditations.svelte",
-            "reusedBy": 10
-          },
-          {
-            "component": "src/lib/components/Icon.svelte",
-            "reusedBy": 10
+            "reusedBy": 12
           },
           {
             "component": "src/lib/components/CtaBand.svelte",
-            "reusedBy": 9
+            "reusedBy": 11
           },
           {
             "component": "src/lib/components/PageHero.svelte",
-            "reusedBy": 8
+            "reusedBy": 10
+          },
+          {
+            "component": "src/lib/components/SectionIntro.svelte",
+            "reusedBy": 9
           },
           {
             "component": "src/lib/components/Testimonials.svelte",
             "reusedBy": 7
           },
           {
-            "component": "src/lib/components/SectionIntro.svelte",
+            "component": "src/lib/components/NumberedList.svelte",
+            "reusedBy": 6
+          },
+          {
+            "component": "src/lib/components/StepCards.svelte",
             "reusedBy": 6
           },
           {
@@ -2124,14 +2142,6 @@
           },
           {
             "component": "src/lib/components/BrochureOffer.svelte",
-            "reusedBy": 5
-          },
-          {
-            "component": "src/lib/components/NumberedList.svelte",
-            "reusedBy": 5
-          },
-          {
-            "component": "src/lib/components/StepCards.svelte",
             "reusedBy": 5
           },
           {
@@ -2147,6 +2157,14 @@
             "reusedBy": 4
           },
           {
+            "component": "src/lib/components/IconCards.svelte",
+            "reusedBy": 3
+          },
+          {
+            "component": "src/lib/components/about/ServiceLineCard.svelte",
+            "reusedBy": 3
+          },
+          {
             "component": "src/lib/components/legal/LegalClauses.svelte",
             "reusedBy": 3
           },
@@ -2160,10 +2178,6 @@
           },
           {
             "component": "src/lib/components/GoogleRating.svelte",
-            "reusedBy": 2
-          },
-          {
-            "component": "src/lib/components/about/ServiceLineCard.svelte",
             "reusedBy": 2
           },
           {
@@ -2499,6 +2513,14 @@
             "reusedBy": 1
           },
           {
+            "component": "src/lib/components/cleaning/CleaningServices.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/cleaning/SparklesIntro.svelte",
+            "reusedBy": 1
+          },
+          {
             "component": "src/lib/components/contact/ContactCards.svelte",
             "reusedBy": 1
           },
@@ -2544,6 +2566,10 @@
           },
           {
             "component": "src/lib/components/contact/WhatsAppButton.svelte",
+            "reusedBy": 1
+          },
+          {
+            "component": "src/lib/components/handyman/HomeownersPanel.svelte",
             "reusedBy": 1
           },
           {
@@ -2615,7 +2641,7 @@
             "reusedBy": 1
           },
           {
-            "component": "src/lib/components/maintenance/CleaningServices.svelte",
+            "component": "src/lib/components/maintenance/SameServiceDesk.svelte",
             "reusedBy": 1
           },
           {
@@ -2757,24 +2783,24 @@
     "fileAreas": {
       "name": "fileAreas",
       "summary": {
-        "totalFiles": 630,
-        "frontend": 289,
+        "totalFiles": 675,
+        "frontend": 331,
         "tooling": 140,
-        "shared": 80,
+        "shared": 82,
         "backend": 47,
         "tests": 25,
         "docs": 18,
         "infrastructure": 14,
-        "database": 8,
+        "database": 9,
         "api": 8,
         "other": 1
       },
       "offenders": [
         {
           "area": "frontend",
-          "files": 289,
-          "sourceFiles": 187,
-          "sourceLines": 8177
+          "files": 331,
+          "sourceFiles": 193,
+          "sourceLines": 8350
         },
         {
           "area": "tooling",
@@ -2784,9 +2810,9 @@
         },
         {
           "area": "shared",
-          "files": 80,
-          "sourceFiles": 80,
-          "sourceLines": 3701
+          "files": 82,
+          "sourceFiles": 82,
+          "sourceLines": 3796
         },
         {
           "area": "backend",
@@ -2814,7 +2840,7 @@
         },
         {
           "area": "database",
-          "files": 8,
+          "files": 9,
           "sourceFiles": 0,
           "sourceLines": 0
         },
@@ -2822,7 +2848,7 @@
           "area": "api",
           "files": 8,
           "sourceFiles": 8,
-          "sourceLines": 264
+          "sourceLines": 266
         },
         {
           "area": "other",
@@ -2836,7 +2862,7 @@
       "name": "inputValidation",
       "summary": {
         "schemaTables": 7,
-        "limitedColumns": 0,
+        "limitedColumns": 11,
         "writeDoors": 0,
         "unvalidatedDoors": 0,
         "looserLimits": 0
@@ -2858,7 +2884,7 @@
       "summary": {
         "clones": 3,
         "duplicatedLines": 52,
-        "totalLines": 18975,
+        "totalLines": 19250,
         "duplicatedPercentage": 0.27
       },
       "offenders": [
